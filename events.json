@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T17:45:00+08:00",
+ "updated": "2026-12-09T00:15:54+08:00",
  "events": [
   {
    "id": "sengkang-pm",
@@ -18,8 +18,8 @@
    "price": {
     "t": "see"
    },
-   "url": "https://www.neighbourhoodshop.sg/events/pasar-malam-night-bazaar-at-sengkang-square-nov2026",
-   "source": "NeighbourhoodShop.sg",
+   "url": "https://sethlui.com/?p=271927",
+   "source": "Seth Lui",
    "desc": {
     "en": "40+ food stalls, rides and game booths on the big field next to Compass One.",
     "zh": "大草场上有 40 多个美食摊位、游乐设施和游戏摊，就在 Compass One 旁。",
@@ -27,87 +27,6 @@
    },
    "highlight": true,
    "venue": "Compass One"
-  },
-  {
-   "id": "woodlands-pm",
-   "cat": "pasar",
-   "name": "Woodlands Pasar Malam",
-   "place": {
-    "en": "Woodlands Square, between Causeway Point and Woodlands MRT",
-    "zh": "Woodlands Square, between Causeway Point and Woodlands MRT",
-    "ms": "Woodlands Square, between Causeway Point and Woodlands MRT"
-   },
-   "lat": 1.436,
-   "lng": 103.7862,
-   "start": "2026-11-12",
-   "end": "2026-12-13",
-   "time": "12pm–10pm",
-   "price": {
-    "t": "see"
-   },
-   "url": "https://www.neighbourhoodshop.sg/events",
-   "source": "NeighbourhoodShop.sg",
-   "desc": {
-    "en": "Night-market snacks and stalls right outside Woodlands MRT.",
-    "zh": "就在兀兰地铁站外的夜市小吃和摊位。",
-    "ms": "Snek dan gerai pasar malam betul-betul di luar MRT Woodlands."
-   },
-   "highlight": false,
-   "venue": "Causeway Point"
-  },
-  {
-   "id": "punggol-pm",
-   "cat": "pasar",
-   "name": "Punggol Central Pasar Malam",
-   "place": {
-    "en": "Open field beside Punggol MRT and Waterway Point",
-    "zh": "Open field beside Punggol MRT and Waterway Point",
-    "ms": "Open field beside Punggol MRT and Waterway Point"
-   },
-   "lat": 1.4053,
-   "lng": 103.9023,
-   "start": "2026-11-20",
-   "end": "2026-12-21",
-   "time": "12pm–10pm",
-   "price": {
-    "t": "see"
-   },
-   "url": "https://www.neighbourhoodshop.sg/events/pasar-malam-night-bazaar-at-punggol-central-nov2026",
-   "source": "NeighbourhoodShop.sg",
-   "desc": {
-    "en": "A month of street food and stalls next to Waterway Point.",
-    "zh": "在 Waterway Point 旁，一整个月的街头美食和摊位。",
-    "ms": "Sebulan makanan jalanan dan gerai di sebelah Waterway Point."
-   },
-   "highlight": false,
-   "venue": "Waterway Point"
-  },
-  {
-   "id": "bedok-pm",
-   "cat": "pasar",
-   "name": "Bedok Central Pasar Malam",
-   "place": {
-    "en": "Bedok Town Square",
-    "zh": "Bedok Town Square",
-    "ms": "Bedok Town Square"
-   },
-   "lat": 1.3245,
-   "lng": 103.9302,
-   "start": "2026-11-28",
-   "end": "2026-12-13",
-   "time": "12pm–10pm",
-   "price": {
-    "t": "see"
-   },
-   "url": "https://www.neighbourhoodshop.sg/events/pasar-malam-night-bazaar-at-bedok-central-nov2026",
-   "source": "NeighbourhoodShop.sg",
-   "desc": {
-    "en": "Neighbourhood night market in the heart of Bedok, near the bus interchange.",
-    "zh": "在勿洛中心的社区夜市，靠近巴士转换站。",
-    "ms": "Pasar malam kejiranan di tengah Bedok, dekat pertukaran bas."
-   },
-   "highlight": false,
-   "venue": "Bedok Mall"
   },
   {
    "id": "tampines-pm",
@@ -133,146 +52,170 @@
     "zh": "淡滨尼地铁站旁 30 天的街头美食、饮料和现场音乐。",
     "ms": "30 hari makanan jalanan, minuman dan muzik langsung di sebelah MRT Tampines."
    },
-   "highlight": true,
+   "highlight": false,
    "venue": "Tampines Mall"
   },
   {
-   "id": "jurongwest-pm",
+   "id": "bedok-pm",
    "cat": "pasar",
-   "name": "Jurong West Pasar Malam",
+   "name": "Bedok Central Pasar Malam",
    "place": {
-    "en": "Around Blocks 501–502, Jurong West St 51",
-    "zh": "Around Blocks 501–502, Jurong West St 51",
-    "ms": "Around Blocks 501–502, Jurong West St 51"
+    "en": "Bedok Town Square",
+    "zh": "Bedok Town Square",
+    "ms": "Bedok Town Square"
    },
-   "lat": 1.3497,
-   "lng": 103.718,
-   "start": "2026-11-07",
-   "end": "2026-12-06",
+   "lat": 1.3245,
+   "lng": 103.9302,
+   "start": "2026-11-28",
+   "end": "2026-12-13",
    "time": "12pm–10pm",
    "price": {
     "t": "see"
    },
-   "url": "https://www.neighbourhoodshop.sg/events",
-   "source": "NeighbourhoodShop.sg",
+   "url": "https://beyondborders.sg/singapore-events/pasar-malam-bedok-town-square-2026-11-28",
+   "source": "Beyond Borders",
    "desc": {
-    "en": "Heartland night market along the walkways of Jurong West.",
-    "zh": "裕廊西组屋走廊旁的社区夜市。",
-    "ms": "Pasar malam kejiranan di sepanjang laluan Jurong West."
+    "en": "Neighbourhood night market in the heart of Bedok, near the bus interchange.",
+    "zh": "在勿洛中心的社区夜市，靠近巴士转换站。",
+    "ms": "Pasar malam kejiranan di tengah Bedok, dekat pertukaran bas."
    },
    "highlight": false,
-   "venue": "Jurong West Street 51"
+   "venue": "Bedok Mall"
   },
   {
-   "id": "twilight",
-   "cat": "popup",
-   "name": "Twilight: Flea & Feast",
+   "id": "downtowneast",
+   "cat": "pasar",
+   "name": "Downtown East Weekend Bazaar",
    "place": {
-    "en": "Suntec Singapore Convention Centre",
-    "zh": "Suntec Singapore Convention Centre",
-    "ms": "Suntec Singapore Convention Centre"
+    "en": "E!Avenue Level 1, Downtown East, Pasir Ris",
+    "zh": "E!Avenue Level 1, Downtown East, Pasir Ris",
+    "ms": "E!Avenue Level 1, Downtown East, Pasir Ris"
    },
-   "lat": 1.2936,
-   "lng": 103.8572,
-   "start": "2026-12-18",
-   "end": "2026-12-20",
-   "time": "12pm–10pm",
-   "price": {
-    "t": "see"
-   },
-   "url": "https://sg.trip.com/guide/info/night-markets-in-singapore.html",
-   "source": "Trip.com",
-   "desc": {
-    "en": "Indoor flea market with halal food, local brands and family activities.",
-    "zh": "室内跳蚤市场：清真美食、本地品牌和亲子活动。",
-    "ms": "Pasar lambak dalam bangunan dengan makanan halal, jenama tempatan dan aktiviti keluarga."
-   },
-   "highlight": false,
-   "venue": "Suntec Singapore Convention & Exhibition Centre"
-  },
-  {
-   "id": "qotsa",
-   "cat": "concert",
-   "name": "Queens of the Stone Age",
-   "place": {
-    "en": "The Star Theatre",
-    "zh": "The Star Theatre",
-    "ms": "The Star Theatre"
-   },
-   "lat": 1.307,
-   "lng": 103.788,
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "time": "8pm",
-   "price": {
-    "t": "from",
-    "v": 148
-   },
-   "url": "https://www.asiaone.com/entertainment/concert-calendar-2026-singapore",
-   "source": "AsiaOne",
-   "desc": {
-    "en": "American rock band on their world tour.",
-    "zh": "美国摇滚乐队的世界巡演。",
-    "ms": "Kumpulan rock Amerika dalam jelajah dunia mereka."
-   },
-   "highlight": false,
-   "venue": "The Star Theatre"
-  },
-  {
-   "id": "5sos",
-   "cat": "concert",
-   "name": "5 Seconds of Summer",
-   "place": {
-    "en": "The Star Theatre",
-    "zh": "The Star Theatre",
-    "ms": "The Star Theatre"
-   },
-   "lat": 1.307,
-   "lng": 103.788,
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "time": "8pm",
-   "price": {
-    "t": "from",
-    "v": 148
-   },
-   "url": "https://www.harpersbazaar.com.sg/lifestyle/upcoming-concerts-and-music-festivals-singapore-dates-and-tickets",
-   "source": "Harper's Bazaar SG",
-   "desc": {
-    "en": "Second Singapore night of the Everyone’s A Star! tour.",
-    "zh": "Everyone’s A Star! 巡演的新加坡第二场。",
-    "ms": "Malam kedua di Singapura untuk jelajah Everyone’s A Star!."
-   },
-   "highlight": false,
-   "venue": "The Star Theatre"
-  },
-  {
-   "id": "twodoor",
-   "cat": "concert",
-   "name": "Two Door Cinema Club",
-   "place": {
-    "en": "Fort Canning Green",
-    "zh": "Fort Canning Green",
-    "ms": "Fort Canning Green"
-   },
-   "lat": 1.2945,
-   "lng": 103.8455,
+   "lat": 1.3777,
+   "lng": 103.9547,
    "start": "2026-12-04",
-   "end": "2026-12-04",
-   "time": "8pm",
+   "end": "2026-12-20",
+   "time": "Fri–Sun, from 11am",
    "price": {
-    "t": "from",
-    "v": 168
+    "t": "free"
    },
-   "url": "https://thehoneycombers.com/singapore/upcoming-concerts-shows-bands-singapore/",
-   "source": "Honeycombers",
+   "url": "https://tcartel.sg/event/downtown-east-weekend-bazaar/",
+   "source": "T-Cartel",
    "desc": {
-    "en": "Open-air indie show for the band’s 15th anniversary tour.",
-    "zh": "这支乐队 15 周年巡演的户外独立音乐会。",
-    "ms": "Konsert indie terbuka sempena jelajah ulang tahun ke-15 kumpulan ini."
+    "en": "Weekend bazaar stalls along the walkway at Downtown East, a short walk from Pasir Ris MRT.",
+    "zh": "白沙浮 Downtown East 走廊上的周末市集摊位，离白沙地铁站不远。",
+    "ms": "Gerai bazar hujung minggu di laluan Downtown East, dekat MRT Pasir Ris."
    },
    "highlight": false,
-   "venue": "Fort Canning Park"
+   "venue": "Downtown East"
+  },
+  {
+   "id": "queenstown-xmas",
+   "cat": "pasar",
+   "name": "Christmas in Queenstown",
+   "place": {
+    "en": "Church of the Good Shepherd, 2 Dundee Road",
+    "zh": "Dundee Road 2 号 Church of the Good Shepherd",
+    "ms": "Church of the Good Shepherd, 2 Dundee Road"
+   },
+   "lat": 1.2953,
+   "lng": 103.804,
+   "start": "2026-12-04",
+   "end": "2026-12-13",
+   "time": "4pm–9.30pm · 4–6 & 11–13 Dec",
+   "price": {
+    "t": "free"
+   },
+   "url": "https://www.facebook.com/christmasinqueenstown/",
+   "source": "Little Day Out",
+   "desc": {
+    "en": "A neighbourly Christmas fair in Queenstown with food, gifts and festive cheer over two weekends.",
+    "zh": "女皇镇社区圣诞市集，两个周末有美食、礼品和节日气氛。",
+    "ms": "Pesta Krismas kejiranan di Queenstown dengan makanan dan hadiah selama dua hujung minggu."
+   },
+   "highlight": false,
+   "venue": "Church of the Good Shepherd, Dundee Road"
+  },
+  {
+   "id": "vantastic-punggol",
+   "cat": "pasar",
+   "name": "Vantastic Flea & Lifestyle Market",
+   "place": {
+    "en": "SAFRA Punggol",
+    "zh": "SAFRA Punggol",
+    "ms": "SAFRA Punggol"
+   },
+   "lat": 1.4067,
+   "lng": 103.9045,
+   "start": "2026-12-10",
+   "end": "2026-12-13",
+   "time": "Daily",
+   "price": {
+    "t": "free"
+   },
+   "url": "https://www.landnpop.com/calendar/vantastic-markets",
+   "source": "landnpop",
+   "desc": {
+    "en": "Four days of flea-market finds and lifestyle stalls at SAFRA Punggol.",
+    "zh": "SAFRA 榜鹅一连四天的跳蚤市场和生活用品摊位。",
+    "ms": "Empat hari barangan pasar lambak dan gerai gaya hidup di SAFRA Punggol."
+   },
+   "highlight": false,
+   "venue": "SAFRA Punggol"
+  },
+  {
+   "id": "japan-carnival",
+   "cat": "pasar",
+   "name": "Japan Year-end Carnival",
+   "place": {
+    "en": "One Punggol",
+    "zh": "One Punggol",
+    "ms": "One Punggol"
+   },
+   "lat": 1.4083,
+   "lng": 103.905,
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "time": "9am–10pm",
+   "price": {
+    "t": "free"
+   },
+   "url": "https://www.bykido.com/blogs/events-and-activities/new-things-for-families-to-do-in-december-2026-in-singapore",
+   "source": "BYKidO",
+   "desc": {
+    "en": "A weekend Japanese-themed fair with snacks and festive stalls at Punggol's community hub.",
+    "zh": "周末日式主题市集，在榜鹅社区中心品尝小吃、逛节日摊位。",
+    "ms": "Pesta bertema Jepun hujung minggu dengan snek dan gerai perayaan di hab komuniti Punggol."
+   },
+   "highlight": false,
+   "venue": "One Punggol"
+  },
+  {
+   "id": "cometogether",
+   "cat": "concert",
+   "name": "Come Together 2026 at Esplanade",
+   "place": {
+    "en": "Esplanade Concourse & Outdoor Theatre",
+    "zh": "滨海艺术中心大厅及户外剧场",
+    "ms": "Concourse & Teater Terbuka Esplanade"
+   },
+   "lat": 1.2897,
+   "lng": 103.8555,
+   "start": "2026-12-07",
+   "end": "2026-12-31",
+   "time": "Nightly sets from 6.45pm",
+   "price": {
+    "t": "free"
+   },
+   "url": "https://littlebigreddot.com/come-together-2026-esplanade-free-concerts-december/",
+   "source": "Little Big Red Dot",
+   "desc": {
+    "en": "Free festive gigs by local bands and choirs every evening by the bay, wrapping up with a New Year's Eve line-up.",
+    "zh": "每晚在海湾边有本地乐队和合唱团的免费节庆演出，除夕夜压轴登场。",
+    "ms": "Persembahan perayaan percuma oleh kumpulan muzik dan koir tempatan setiap malam di tepi teluk, berakhir pada malam Tahun Baharu."
+   },
+   "highlight": true,
+   "venue": "Esplanade - Theatres on the Bay"
   },
   {
    "id": "six60",
@@ -287,12 +230,12 @@
    "lng": 103.8355,
    "start": "2026-12-10",
    "end": "2026-12-10",
-   "time": "Evening",
+   "time": "8pm",
    "price": {
     "t": "see"
    },
-   "url": "https://www.asiaone.com/entertainment/concert-calendar-2026-singapore",
-   "source": "AsiaOne",
+   "url": "https://www.bandwagon.asia/articles/new-zealand-sensation-six60-to-make-singapore-debut-with-right-here-right-now-asia-tour-this-december",
+   "source": "Bandwagon",
    "desc": {
     "en": "New Zealand band live near Orchard Road.",
     "zh": "新西兰乐队在乌节路附近现场演出。",
@@ -302,32 +245,143 @@
    "venue": "*SCAPE"
   },
   {
-   "id": "bestards",
+   "id": "wolfalice",
    "cat": "concert",
-   "name": "Bestards",
+   "name": "Wolf Alice",
    "place": {
-    "en": "The Theatre at Mediacorp",
-    "zh": "The Theatre at Mediacorp",
-    "ms": "The Theatre at Mediacorp"
+    "en": "Fort Canning Green, Fort Canning Park",
+    "zh": "福康宁公园 Fort Canning Green",
+    "ms": "Fort Canning Green, Taman Fort Canning"
    },
-   "lat": 1.2934,
-   "lng": 103.7869,
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "time": "Evening",
+   "lat": 1.2945,
+   "lng": 103.846,
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "time": "8pm",
    "price": {
     "t": "from",
-    "v": 88
+    "v": 158
    },
-   "url": "https://www.asiaone.com/entertainment/concert-calendar-2026-singapore",
-   "source": "AsiaOne",
+   "url": "https://lamcpresents.com/wolf-alice-live-in-singapore/",
+   "source": "Bandwagon",
    "desc": {
-    "en": "Taiwanese band live at one-north.",
-    "zh": "台湾乐队在纬壹科技城现场演出。",
-    "ms": "Kumpulan Taiwan secara langsung di one-north."
+    "en": "The British indie-rock band plays an open-air night on the lawn at Fort Canning.",
+    "zh": "英国独立摇滚乐队在福康宁草坪上带来一场露天演出。",
+    "ms": "Kumpulan indie-rock British ini beraksi di padang terbuka Fort Canning."
+   },
+   "highlight": true,
+   "venue": "Fort Canning Park"
+  },
+  {
+   "id": "sso-xmas",
+   "cat": "concert",
+   "name": "SSO Christmas Concert",
+   "place": {
+    "en": "Esplanade Concert Hall",
+    "zh": "滨海艺术中心音乐厅",
+    "ms": "Dewan Konsert Esplanade"
+   },
+   "lat": 1.2897,
+   "lng": 103.8555,
+   "start": "2026-12-11",
+   "end": "2026-12-12",
+   "time": "7.30pm",
+   "price": {
+    "t": "from",
+    "v": 48
+   },
+   "url": "https://www.esplanade.com/whats-on/2026/sso-christmas-concert",
+   "source": "Esplanade",
+   "desc": {
+    "en": "The Singapore Symphony Orchestra's festive programme, with Nutcracker favourites and choral Christmas music.",
+    "zh": "新加坡交响乐团的圣诞音乐会，演出《胡桃夹子》名曲和圣诞合唱作品。",
+    "ms": "Program perayaan Orkestra Simfoni Singapura dengan petikan Nutcracker dan lagu koir Krismas."
    },
    "highlight": false,
-   "venue": "The Theatre at Mediacorp"
+   "venue": "Esplanade Concert Hall"
+  },
+  {
+   "id": "slowdive",
+   "cat": "concert",
+   "name": "Slowdive",
+   "place": {
+    "en": "Fort Canning Green",
+    "zh": "Fort Canning Green",
+    "ms": "Fort Canning Green"
+   },
+   "lat": 1.2945,
+   "lng": 103.8455,
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "time": "8pm",
+   "price": {
+    "t": "from",
+    "v": 158
+   },
+   "url": "https://www.sistic.com.sg/events/slowdive1226",
+   "source": "SISTIC",
+   "desc": {
+    "en": "British shoegaze pioneers play an open-air night on the Fort Canning lawn.",
+    "zh": "英国自赏派先驱乐队在福康宁草坪的户外演出。",
+    "ms": "Perintis shoegaze British bermain di halaman terbuka Fort Canning."
+   },
+   "highlight": true,
+   "venue": "Fort Canning Park"
+  },
+  {
+   "id": "numberblocks",
+   "cat": "concert",
+   "name": "Numberblocks Musical: The Second Story",
+   "place": {
+    "en": "Sands Theatre, Marina Bay Sands",
+    "zh": "滨海湾金沙剧院",
+    "ms": "Teater Sands, Marina Bay Sands"
+   },
+   "lat": 1.284,
+   "lng": 103.8592,
+   "start": "2026-12-16",
+   "end": "2026-12-20",
+   "time": "16–18 Dec 3pm & 7pm · 19–20 Dec from 11am",
+   "price": {
+    "t": "from",
+    "v": 58
+   },
+   "url": "https://littlebigreddot.com/numberblocks-musical-the-second-story-sands-theatre-december-2026/",
+   "source": "Little Big Red Dot",
+   "desc": {
+    "en": "A sing-along stage show where the counting-block characters turn maths into songs for young kids.",
+    "zh": "数字积木角色登台载歌载舞，让小朋友在歌声中学数学。",
+    "ms": "Persembahan pentas yang mengajak kanak-kanak menyanyi sambil watak blok nombor menjadikan matematik satu lagu."
+   },
+   "highlight": false,
+   "venue": "Sands Theatre"
+  },
+  {
+   "id": "bts",
+   "cat": "concert",
+   "name": "BTS World Tour ‘Arirang’",
+   "place": {
+    "en": "National Stadium",
+    "zh": "National Stadium",
+    "ms": "National Stadium"
+   },
+   "lat": 1.3044,
+   "lng": 103.8746,
+   "start": "2026-12-17",
+   "end": "2026-12-22",
+   "time": "7pm · 17, 19, 20, 22 Dec",
+   "price": {
+    "t": "soldout"
+   },
+   "url": "https://ticketmaster.sg/activity/detail/26sg_bts",
+   "source": "Ticketmaster",
+   "desc": {
+    "en": "Four nights of BTS at the National Stadium – take the bus or MRT, roads will be busy.",
+    "zh": "BTS 在国家体育场连开四场，交通繁忙，建议搭巴士或地铁。",
+    "ms": "Empat malam BTS di Stadium Nasional – naik bas atau MRT, jalan akan sesak."
+   },
+   "highlight": false,
+   "venue": "National Stadium Singapore"
   },
   {
    "id": "evangelion",
@@ -347,8 +401,8 @@
     "t": "from",
     "v": 168
    },
-   "url": "https://thehoneycombers.com/singapore/things-to-do-in-singapore-december/",
-   "source": "Honeycombers",
+   "url": "https://www.sistic.com.sg/events/evangelion1226",
+   "source": "SISTIC",
    "desc": {
     "en": "The voice behind the Evangelion theme songs, live in Singapore.",
     "zh": "《新世纪福音战士》主题曲原唱现场演出。",
@@ -358,59 +412,169 @@
    "venue": "Capitol Theatre"
   },
   {
-   "id": "kavana",
+   "id": "messiah",
    "cat": "concert",
-   "name": "Kavana",
+   "name": "Bach Collegium Japan: Handel's Messiah",
    "place": {
-    "en": "The Theatre at Mediacorp",
-    "zh": "The Theatre at Mediacorp",
-    "ms": "The Theatre at Mediacorp"
+    "en": "Esplanade Concert Hall",
+    "zh": "滨海艺术中心音乐厅",
+    "ms": "Dewan Konsert Esplanade"
    },
-   "lat": 1.2934,
-   "lng": 103.7869,
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "time": "Evening",
+   "lat": 1.2897,
+   "lng": 103.8555,
+   "start": "2026-12-26",
+   "end": "2026-12-27",
+   "time": "26 Dec 7.30pm · 27 Dec 4pm",
    "price": {
     "t": "from",
-    "v": 118
+    "v": 88
    },
-   "url": "https://www.asiaone.com/entertainment/concert-calendar-2026-singapore",
-   "source": "AsiaOne",
+   "url": "https://www.esplanade.com/whats-on/2026/bach-collegium-japan-handels-messiah",
+   "source": "Little Big Red Dot",
    "desc": {
-    "en": "English pop singer’s Singapore show.",
-    "zh": "英国流行歌手的新加坡演出。",
-    "ms": "Persembahan penyanyi pop England di Singapura."
+    "en": "Japan's acclaimed baroque ensemble performs the full Messiah over the Christmas weekend.",
+    "zh": "日本著名巴洛克乐团在圣诞周末演出完整的《弥赛亚》。",
+    "ms": "Ensembel barok terkenal Jepun mempersembahkan Messiah penuh pada hujung minggu Krismas."
    },
    "highlight": false,
-   "venue": "The Theatre at Mediacorp"
+   "venue": "Esplanade Concert Hall"
   },
   {
-   "id": "bts",
+   "id": "chyichin",
    "cat": "concert",
-   "name": "BTS World Tour ‘Arirang’",
+   "name": "Chyi Chin: Belong To Us Live 2026",
    "place": {
-    "en": "National Stadium",
-    "zh": "National Stadium",
-    "ms": "National Stadium"
+    "en": "Sands Grand Ballroom, Marina Bay Sands",
+    "zh": "滨海湾金沙大宴会厅",
+    "ms": "Sands Grand Ballroom, Marina Bay Sands"
    },
-   "lat": 1.3044,
-   "lng": 103.8746,
-   "start": "2026-12-17",
-   "end": "2026-12-22",
-   "time": "17, 19, 20, 22 Dec",
+   "lat": 1.2835,
+   "lng": 103.859,
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "time": "8pm",
    "price": {
-    "t": "soldout"
+    "t": "from",
+    "v": 98
    },
-   "url": "https://www.harpersbazaar.com.sg/lifestyle/upcoming-concerts-and-music-festivals-singapore-dates-and-tickets",
-   "source": "Harper's Bazaar SG",
+   "url": "https://www.marinabaysands.com/sandsliveseason",
+   "source": "Bandwagon",
    "desc": {
-    "en": "Four nights of BTS at the National Stadium – take the bus or MRT, roads will be busy.",
-    "zh": "BTS 在国家体育场连开四场，交通繁忙，建议搭巴士或地铁。",
-    "ms": "Empat malam BTS di Stadium Nasional – naik bas atau MRT, jalan akan sesak."
+    "en": "Taiwanese rock-ballad legend Chyi Chin opens Marina Bay Sands' year-end concert season.",
+    "zh": "台湾摇滚情歌天王齐秦为滨海湾金沙年终演唱会季揭开序幕。",
+    "ms": "Legenda balada rock Taiwan, Chyi Chin, membuka musim konsert hujung tahun Marina Bay Sands."
    },
-   "highlight": true,
-   "venue": "National Stadium Singapore"
+   "highlight": false,
+   "venue": "Marina Bay Sands Expo and Convention Centre"
+  },
+  {
+   "id": "raymondlam",
+   "cat": "concert",
+   "name": "Raymond Lam: Go With The Flow World Tour",
+   "place": {
+    "en": "Sands Grand Ballroom, Marina Bay Sands",
+    "zh": "滨海湾金沙大宴会厅",
+    "ms": "Sands Grand Ballroom, Marina Bay Sands"
+   },
+   "lat": 1.2835,
+   "lng": 103.859,
+   "start": "2026-12-30",
+   "end": "2026-12-31",
+   "time": "8pm",
+   "price": {
+    "t": "from",
+    "v": 98
+   },
+   "url": "https://www.bandwagon.asia/articles/chyi-chin-raymond-lam-michael-wong-to-headline-marina-bay-sands-year-end-sands-live-season",
+   "source": "Bandwagon",
+   "desc": {
+    "en": "Hong Kong singer-actor Raymond Lam plays two year-end shows, including a New Year's Eve concert.",
+    "zh": "香港歌手兼演员林峯年末连开两场，包括除夕夜演唱会。",
+    "ms": "Penyanyi dan pelakon Hong Kong, Raymond Lam, membuat dua persembahan hujung tahun termasuk konsert malam Tahun Baharu."
+   },
+   "highlight": false,
+   "venue": "Marina Bay Sands Expo and Convention Centre"
+  },
+  {
+   "id": "supermario",
+   "cat": "popup",
+   "name": "Super Mario Holiday Power-Up",
+   "place": {
+    "en": "VivoCity",
+    "zh": "怡丰城",
+    "ms": "VivoCity"
+   },
+   "lat": 1.2644,
+   "lng": 103.8222,
+   "start": "2026-11-13",
+   "end": "2026-12-27",
+   "time": "10am–10pm · snowfall Tue–Sun 7.30pm & 8.30pm",
+   "price": {
+    "t": "free"
+   },
+   "url": "https://www.vivocity.com.sg/happenings/super-mario-holiday-power-up/",
+   "source": "Little Big Red Dot",
+   "desc": {
+    "en": "Mario-themed Christmas installations, a Nintendo pop-up shop and evening snowfall at the waterfront mall.",
+    "zh": "海滨商场里有马里奥主题圣诞装置、任天堂快闪店和夜间人造雪。",
+    "ms": "Pameran Krismas bertema Mario, kedai pop-up Nintendo dan salji buatan waktu malam di pusat beli-belah tepi laut."
+   },
+   "highlight": false,
+   "venue": "VivoCity"
+  },
+  {
+   "id": "xmasvillage",
+   "cat": "popup",
+   "name": "The Great Christmas Village",
+   "place": {
+    "en": "Ngee Ann City Civic Plaza & Shaw House Urban Plaza, Orchard Road",
+    "zh": "Ngee Ann City Civic Plaza & Shaw House Urban Plaza, Orchard Road",
+    "ms": "Ngee Ann City Civic Plaza & Shaw House Urban Plaza, Orchard Road"
+   },
+   "lat": 1.3025,
+   "lng": 103.8345,
+   "start": "2026-11-13",
+   "end": "2027-01-03",
+   "time": "3pm–10pm",
+   "price": {
+    "t": "free"
+   },
+   "url": "https://christmas.orchardroad.org/great-christmas-village",
+   "source": "Orchard Road",
+   "desc": {
+    "en": "Carnival rides, games and festive food stalls on Orchard Road; entry is free, rides are paid.",
+    "zh": "乌节路上的嘉年华游乐设施、游戏和节日美食摊，免费入场，游戏另收费。",
+    "ms": "Tunggangan karnival, permainan dan gerai makanan perayaan di Orchard Road; masuk percuma."
+   },
+   "highlight": false,
+   "venue": "Ngee Ann City"
+  },
+  {
+   "id": "capitol-market",
+   "cat": "popup",
+   "name": "Capitol Singapore Christmas Market",
+   "place": {
+    "en": "Capitol Singapore outdoor plaza",
+    "zh": "首都新加坡户外广场",
+    "ms": "Plaza luar Capitol Singapore"
+   },
+   "lat": 1.2934,
+   "lng": 103.8515,
+   "start": "2026-11-27",
+   "end": "2026-12-27",
+   "time": "12pm–9pm · snowfall 7pm–9pm",
+   "price": {
+    "t": "free"
+   },
+   "url": "https://thehoneycombers.com/singapore/capitol-singapore-chijmes-christmas-2026/",
+   "source": "Honeycombers",
+   "desc": {
+    "en": "Browse local crafts and handmade gifts, then stay for weekend carolling under the Singing Tree.",
+    "zh": "选购本地手工艺品和礼物，周末还能在“歌唱圣诞树”下听报佳音。",
+    "ms": "Beli kraf tempatan dan hadiah buatan tangan, kemudian dengar nyanyian Krismas di Singing Tree pada hujung minggu."
+   },
+   "highlight": false,
+   "venue": "Capitol Singapore"
   },
   {
    "id": "wonderland",
@@ -425,12 +589,13 @@
    "lng": 103.8636,
    "start": "2026-11-27",
    "end": "2027-01-03",
-   "time": "Evenings",
+   "time": "6.30pm–11pm",
    "price": {
-    "t": "see"
+    "t": "from",
+    "v": 9
    },
-   "url": "https://www.eventful-sg.com/blog/posts/christmas-markets-singapore-2026-dates",
-   "source": "Eventful SG",
+   "url": "https://christmaswonderland.sg/",
+   "source": "Christmas Wonderland",
    "desc": {
     "en": "Light installations, rides and a festive market by the Supertrees.",
     "zh": "擎天树旁的灯饰、游乐设施和圣诞市集。",
@@ -438,6 +603,33 @@
    },
    "highlight": true,
    "venue": "Gardens by the Bay"
+  },
+  {
+   "id": "ikea",
+   "cat": "popup",
+   "name": "IKEA Christmas Vinterland Market",
+   "place": {
+    "en": "IKEA Tampines, Level 3",
+    "zh": "IKEA Tampines, Level 3",
+    "ms": "IKEA Tampines, Level 3"
+   },
+   "lat": 1.3743,
+   "lng": 103.9325,
+   "start": "2026-12-04",
+   "end": "2026-12-20",
+   "time": "Fri–Sun",
+   "price": {
+    "t": "free"
+   },
+   "url": "https://www.ikea.com/sg/en/campaigns/christmas/",
+   "source": "IKEA",
+   "desc": {
+    "en": "IKEA’s Christmas market on Friday-to-Sunday weekends, with Santa visits too.",
+    "zh": "IKEA 淡滨尼的周末圣诞市集（周五至周日），还有圣诞老人见面会。",
+    "ms": "Pasar Krismas IKEA setiap Jumaat hingga Ahad, dengan kunjungan Santa."
+   },
+   "highlight": false,
+   "venue": "IKEA Tampines"
   },
   {
    "id": "worldxmas",
@@ -452,12 +644,12 @@
    "lng": 103.846,
    "start": "2026-12-10",
    "end": "2027-01-03",
-   "time": "Evenings",
+   "time": "Mon–Thu 5pm–11pm · Fri–Sun 4pm–11pm",
    "price": {
     "t": "free"
    },
-   "url": "https://www.bykido.com/blogs/events-and-activities/christmas-events-markets-activities-to-explore-with-your-family",
-   "source": "bykido",
+   "url": "https://worldchristmasmarket.org/",
+   "source": "World Christmas Market",
    "desc": {
     "en": "European-style Christmas market with a giant real tree and live music.",
     "zh": "欧洲风格的圣诞市集，有巨型真圣诞树和现场音乐。",
@@ -467,275 +659,196 @@
    "venue": "Fort Canning Park"
   },
   {
-   "id": "mario",
+   "id": "beautyfiesta",
    "cat": "popup",
-   "name": "Super Mario Holiday Power-Up",
+   "name": "Beauty Fiesta Christmas 2026",
    "place": {
-    "en": "VivoCity",
-    "zh": "VivoCity",
-    "ms": "VivoCity"
+    "en": "Singapore Expo Hall 5B",
+    "zh": "新加坡博览中心 5B 馆",
+    "ms": "Dewan 5B, Singapore Expo"
    },
-   "lat": 1.2644,
-   "lng": 103.8222,
-   "start": "2026-11-13",
-   "end": "2026-12-27",
-   "time": "Mall hours",
+   "lat": 1.3352,
+   "lng": 103.962,
+   "start": "2026-12-11",
+   "end": "2026-12-20",
+   "time": "10am–9pm · 11–13 & 17–20 Dec",
    "price": {
-    "t": "free"
+    "t": "from",
+    "v": 10
    },
-   "url": "https://www.vanillaluxury.sg/fun-things-do-singapore",
-   "source": "Vanilla Luxury",
+   "url": "https://www.beautyfiesta.com.sg/",
+   "source": "MissLobang",
    "desc": {
-    "en": "A 10-metre Mario, game zones and a Nintendo pop-up store (1–27 Dec).",
-    "zh": "10 米高的马里奥、游戏区和任天堂快闪店（12 月 1–27 日）。",
-    "ms": "Mario setinggi 10 meter, zon permainan dan kedai pop-up Nintendo (1–27 Dis)."
-   },
-   "highlight": true,
-   "venue": "VivoCity"
-  },
-  {
-   "id": "lego",
-   "cat": "popup",
-   "name": "LEGO Christmas pop-up",
-   "place": {
-    "en": "Outside Ngee Ann City, Orchard Road",
-    "zh": "Outside Ngee Ann City, Orchard Road",
-    "ms": "Outside Ngee Ann City, Orchard Road"
-   },
-   "lat": 1.3025,
-   "lng": 103.8345,
-   "start": "2026-11-13",
-   "end": "2026-12-22",
-   "time": "Daily",
-   "price": {
-    "t": "free"
-   },
-   "url": "https://connectatchangi.sg/christmas-in-singapore-guide/",
-   "source": "BizConnect@Changi",
-   "desc": {
-    "en": "Festive LEGO builds and photo spots along the Orchard Road light-up.",
-    "zh": "乌节路灯饰旁的乐高圣诞造景和拍照点。",
-    "ms": "Binaan LEGO perayaan dan tempat bergambar di sepanjang lampu Orchard Road."
+    "en": "A big beauty sale with hundreds of skincare and make-up brands at deep year-end discounts.",
+    "zh": "数百个护肤和彩妆品牌齐聚的大型美妆特卖会，年末折扣多多。",
+    "ms": "Jualan kecantikan besar dengan ratusan jenama penjagaan kulit dan solekan pada harga potongan hujung tahun."
    },
    "highlight": false,
-   "venue": "Ngee Ann City"
+   "venue": "Singapore EXPO"
   },
   {
-   "id": "chijmes",
+   "id": "twilight",
    "cat": "popup",
-   "name": "Golden Splendour at CHIJMES",
+   "name": "Twilight: Flea & Feast",
    "place": {
-    "en": "CHIJMES",
-    "zh": "CHIJMES",
-    "ms": "CHIJMES"
+    "en": "Suntec Singapore Convention Centre",
+    "zh": "Suntec Singapore Convention Centre",
+    "ms": "Suntec Singapore Convention Centre"
    },
-   "lat": 1.2953,
-   "lng": 103.852,
-   "start": "2026-11-13",
+   "lat": 1.2936,
+   "lng": 103.8572,
+   "start": "2026-12-18",
+   "end": "2026-12-20",
+   "time": "12pm–10pm",
+   "price": {
+    "t": "see"
+   },
+   "url": "https://www.landnpop.com/calendar/twilight-flea-and-feast",
+   "source": "landnpop",
+   "desc": {
+    "en": "Indoor flea market with halal food, local brands and family activities.",
+    "zh": "室内跳蚤市场：清真美食、本地品牌和亲子活动。",
+    "ms": "Pasar lambak dalam bangunan dengan makanan halal, jenama tempatan dan aktiviti keluarga."
+   },
+   "highlight": false,
+   "venue": "Suntec Singapore Convention & Exhibition Centre"
+  },
+  {
+   "id": "publicgarden",
+   "cat": "popup",
+   "name": "Public Garden Christmas 2026",
+   "place": {
+    "en": "Suntec Convention Hall 405–406",
+    "zh": "新达会展中心 405–406 厅",
+    "ms": "Dewan 405–406, Suntec Convention Centre"
+   },
+   "lat": 1.2936,
+   "lng": 103.8572,
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "time": "1pm–7pm",
+   "price": {
+    "t": "free"
+   },
+   "url": "https://www.herworld.com/life/christmas-markets-singapore-shopping-gift-decoration-festive-treat",
+   "source": "Her World",
+   "desc": {
+    "en": "Indie makers and local designers sell handmade gifts, prints and crafts at this festive weekend market.",
+    "zh": "本地独立设计师和手作人在这个节庆周末市集出售手工礼物、印刷品和工艺品。",
+    "ms": "Pembuat bebas dan pereka tempatan menjual hadiah buatan tangan, cetakan dan kraf di pasar hujung minggu perayaan ini."
+   },
+   "highlight": false,
+   "venue": "Suntec Singapore Convention & Exhibition Centre"
+  },
+  {
+   "id": "zoolympix",
+   "cat": "different",
+   "name": "Zoolympix at Mandai",
+   "place": {
+    "en": "Mandai Wildlife East, East Lawn",
+    "zh": "万礼野生动物园东区草坪",
+    "ms": "Halaman Timur, Mandai Wildlife East"
+   },
+   "lat": 1.4045,
+   "lng": 103.7905,
+   "start": "2026-11-07",
+   "end": "2027-01-03",
+   "time": "10am–7pm",
+   "price": {
+    "t": "from",
+    "v": 20
+   },
+   "url": "https://www.mandai.com/en/discover-mandai/events/zoolympix.html",
+   "source": "Little Big Red Dot",
+   "desc": {
+    "en": "Kids take on ten animal-inspired sports challenges and earn a medal at this festive play village.",
+    "zh": "孩子们在节日游乐村挑战十项以动物为灵感的运动项目并赢取奖牌。",
+    "ms": "Kanak-kanak menyahut sepuluh cabaran sukan berinspirasikan haiwan dan memenangi pingat."
+   },
+   "highlight": false,
+   "venue": "Mandai Wildlife Reserve"
+  },
+  {
+   "id": "trainshow",
+   "cat": "different",
+   "name": "Christmas Train Show",
+   "place": {
+    "en": "Flower Dome, Gardens by the Bay",
+    "zh": "Flower Dome, Gardens by the Bay",
+    "ms": "Flower Dome, Gardens by the Bay"
+   },
+   "lat": 1.284,
+   "lng": 103.8645,
+   "start": "2026-11-20",
+   "end": "2027-01-03",
+   "time": "9am–9pm",
+   "price": {
+    "t": "from",
+    "v": 12
+   },
+   "url": "https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/gardens-by-the-bay-christmas-train-show-2026.html",
+   "source": "Gardens by the Bay",
+   "desc": {
+    "en": "Model trains wind through festive flower displays inside the Flower Dome.",
+    "zh": "花穹里，模型火车穿梭于节日花卉布景之间。",
+    "ms": "Kereta api model melalui paparan bunga perayaan di dalam Flower Dome."
+   },
+   "highlight": false,
+   "venue": "Flower Dome"
+  },
+  {
+   "id": "lelong",
+   "cat": "different",
+   "name": "Lelong! Lelong! Pasar Malam Exhibition",
+   "place": {
+    "en": "One Punggol, Level 1 Celebration Square",
+    "zh": "One Punggol 一楼庆典广场",
+    "ms": "One Punggol, Aras 1 Celebration Square"
+   },
+   "lat": 1.4083,
+   "lng": 103.905,
+   "start": "2026-12-04",
    "end": "2026-12-31",
+   "time": "10am–10pm",
+   "price": {
+    "t": "free"
+   },
+   "url": "https://www.roots.gov.sg/han/neighborhoods/punggol/lelong-lelong-pasar-malam-in-singapore",
+   "source": "Roots.sg (National Heritage Board)",
+   "desc": {
+    "en": "A free walk-through display on how Singapore's night markets began and changed over a century.",
+    "zh": "免费自助展览，讲述新加坡夜市的起源和百年来的变化。",
+    "ms": "Pameran percuma tentang asal-usul pasar malam Singapura dan perubahannya selama seabad."
+   },
+   "highlight": false,
+   "venue": "One Punggol"
+  },
+  {
+   "id": "glow",
+   "cat": "different",
+   "name": "Gardens-A-Glow",
+   "place": {
+    "en": "Singapore Botanic Gardens",
+    "zh": "Singapore Botanic Gardens",
+    "ms": "Singapore Botanic Gardens"
+   },
+   "lat": 1.3138,
+   "lng": 103.8159,
+   "start": "2026-12-05",
+   "end": "2027-01-03",
    "time": "Evenings",
    "price": {
     "t": "free"
    },
-   "url": "https://www.vanillaluxury.sg/fun-things-do-singapore",
-   "source": "Vanilla Luxury",
+   "url": "https://sbg.nparks.gov.sg/events/gardens-a-glow",
+   "source": "NParks",
    "desc": {
-    "en": "Light displays, festive markets, carolling and snowfall in a historic chapel courtyard.",
-    "zh": "在历史建筑庭院里的灯饰、圣诞市集、圣诞歌和人造雪。",
-    "ms": "Paparan lampu, pasar perayaan, nyanyian Krismas dan salji di halaman bangunan bersejarah."
+    "en": "Around 250 community-decorated trees and a glowing light trail through Earth’s history in the Botanic Gardens.",
+    "zh": "植物园里约 250 棵社区装饰的圣诞树，以及讲述地球历史的灯光步道。",
+    "ms": "Kira-kira 250 pokok dihias komuniti dan laluan cahaya sejarah Bumi di Taman Botani."
    },
    "highlight": false,
-   "venue": "CHIJMES"
-  },
-  {
-   "id": "brewclub",
-   "cat": "popup",
-   "name": "Weekend Brew Club: Bubble Tea Edition",
-   "place": {
-    "en": "Punggol Digital District",
-    "zh": "Punggol Digital District",
-    "ms": "Punggol Digital District"
-   },
-   "lat": 1.4077,
-   "lng": 103.91,
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "time": "Daytime",
-   "price": {
-    "t": "free"
-   },
-   "url": "https://danamic.org/2026/11/27/december-2026-pop-ups-free-boba-in-punggol-thrift-at-bugis/",
-   "source": "Danamic",
-   "desc": {
-    "en": "Free bubble tea pop-up with games by the waterfront.",
-    "zh": "海滨的免费珍珠奶茶快闪活动和游戏。",
-    "ms": "Pop-up teh boba percuma dengan permainan di tepi air."
-   },
-   "highlight": false,
-   "venue": "Punggol Digital District"
-  },
-  {
-   "id": "canberra",
-   "cat": "popup",
-   "name": "Christmas Makers’ Market",
-   "place": {
-    "en": "Bukit Canberra",
-    "zh": "Bukit Canberra",
-    "ms": "Bukit Canberra"
-   },
-   "lat": 1.447,
-   "lng": 103.827,
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "time": "Daytime",
-   "price": {
-    "t": "free"
-   },
-   "url": "https://danamic.org/2026/11/27/december-2026-pop-ups-free-boba-in-punggol-thrift-at-bugis/",
-   "source": "Danamic",
-   "desc": {
-    "en": "Local makers and handmade gifts in Sembawang.",
-    "zh": "三巴旺的本地手作市集和手工礼物。",
-    "ms": "Pembuat tempatan dan hadiah buatan tangan di Sembawang."
-   },
-   "highlight": false,
-   "venue": "Bukit Canberra"
-  },
-  {
-   "id": "ikea",
-   "cat": "popup",
-   "name": "IKEA Christmas Vinterland Market",
-   "place": {
-    "en": "IKEA Tampines, Alexandra and Jurong",
-    "zh": "IKEA Tampines, Alexandra and Jurong",
-    "ms": "IKEA Tampines, Alexandra and Jurong"
-   },
-   "lat": 1.3743,
-   "lng": 103.9325,
-   "start": "2026-12-04",
-   "end": "2026-12-20",
-   "time": "Weekends",
-   "price": {
-    "t": "free"
-   },
-   "url": "https://thehoneycombers.com/singapore/things-to-do-this-weekend-singapore/",
-   "source": "Honeycombers",
-   "desc": {
-    "en": "IKEA’s first Christmas market, on weekends at three stores.",
-    "zh": "IKEA 首个圣诞市集，周末在三家分店举行。",
-    "ms": "Pasar Krismas pertama IKEA, setiap hujung minggu di tiga kedai."
-   },
-   "highlight": false,
-   "venue": "IKEA Tampines"
-  },
-  {
-   "id": "hammock",
-   "cat": "popup",
-   "name": "The Hammock Market",
-   "place": {
-    "en": "Aperia Mall, Kallang",
-    "zh": "Aperia Mall, Kallang",
-    "ms": "Aperia Mall, Kallang"
-   },
-   "lat": 1.3103,
-   "lng": 103.8644,
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "12pm–7pm",
-   "price": {
-    "t": "free"
-   },
-   "url": "https://thehoneycombers.com/singapore/things-to-do-this-weekend-singapore/",
-   "source": "Honeycombers",
-   "desc": {
-    "en": "Independent makers, vintage finds and food in Kallang.",
-    "zh": "加冷的独立设计师、古着和美食市集。",
-    "ms": "Pembuat bebas, barangan vintaj dan makanan di Kallang."
-   },
-   "highlight": false,
-   "venue": "Aperia Mall"
-  },
-  {
-   "id": "designassembly",
-   "cat": "popup",
-   "name": "Design Assembly Christmas Market",
-   "place": {
-    "en": "CHIJMES Hall",
-    "zh": "CHIJMES Hall",
-    "ms": "CHIJMES Hall"
-   },
-   "lat": 1.2953,
-   "lng": 103.852,
-   "start": "2026-12-02",
-   "end": "2026-12-03",
-   "time": "2 Dec 5pm–10pm · 3 Dec 10am–9pm",
-   "price": {
-    "t": "free"
-   },
-   "url": "https://thehoneycombers.com/singapore/things-to-do-in-singapore-december/",
-   "source": "Honeycombers",
-   "desc": {
-    "en": "Two days of local designers and gift ideas.",
-    "zh": "两天的本地设计师市集和礼物灵感。",
-    "ms": "Dua hari pereka tempatan dan idea hadiah."
-   },
-   "highlight": false,
-   "venue": "CHIJMES"
-  },
-  {
-   "id": "comiccon",
-   "cat": "different",
-   "name": "Singapore Comic Con 2026",
-   "place": {
-    "en": "Sands Expo & Convention Centre",
-    "zh": "Sands Expo & Convention Centre",
-    "ms": "Sands Expo & Convention Centre"
-   },
-   "lat": 1.2835,
-   "lng": 103.859,
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "time": "10.30am–8pm",
-   "price": {
-    "t": "from",
-    "v": 38
-   },
-   "url": "https://thehoneycombers.com/singapore/things-to-do-this-weekend-singapore/",
-   "source": "Honeycombers",
-   "desc": {
-    "en": "Comics, cosplay, celebrity guests and collectibles.",
-    "zh": "漫画、角色扮演、明星嘉宾和收藏品。",
-    "ms": "Komik, cosplay, tetamu selebriti dan barangan koleksi."
-   },
-   "highlight": true,
-   "venue": "Marina Bay Sands Expo and Convention Centre"
-  },
-  {
-   "id": "dino",
-   "cat": "different",
-   "name": "Dino-A-Live: Dinosaur Odyssey",
-   "place": {
-    "en": "Resorts World Convention Centre, Sentosa",
-    "zh": "Resorts World Convention Centre, Sentosa",
-    "ms": "Resorts World Convention Centre, Sentosa"
-   },
-   "lat": 1.256,
-   "lng": 103.82,
-   "start": "2026-12-03",
-   "end": "2026-12-06",
-   "time": "Various times",
-   "price": {
-    "t": "see"
-   },
-   "url": "https://confirmgood.com/post/things-to-do-singapore-december-2026/",
-   "source": "ConfirmGood",
-   "desc": {
-    "en": "Life-sized dinosaurs come to life on stage – great for kids.",
-    "zh": "真实大小的恐龙舞台秀，适合小朋友。",
-    "ms": "Dinosaur bersaiz sebenar di atas pentas – sesuai untuk kanak-kanak."
-   },
-   "highlight": false,
-   "venue": "Resorts World Convention Centre"
+   "venue": "Singapore Botanic Gardens"
   },
   {
    "id": "gameon",
@@ -750,46 +863,101 @@
    "lng": 103.859,
    "start": "2026-12-11",
    "end": "2026-12-13",
-   "time": "Daytime",
+   "time": "10am–10pm",
    "price": {
-    "t": "see"
+    "t": "from",
+    "v": 20
    },
-   "url": "https://www.bykido.com/blogs/events-and-activities/new-things-for-families-to-do-in-december-2026-in-singapore",
+   "url": "https://www.bykido.com/blogs/events-and-activities/discover-game-on-dreamers-2026-singapores-newest-gaming-festival",
    "source": "bykido",
    "desc": {
     "en": "Arcade games, esports and cosplay across three themed zones.",
     "zh": "三个主题区：街机游戏、电竞比赛和角色扮演。",
     "ms": "Permainan arked, e-sukan dan cosplay di tiga zon bertema."
    },
-   "highlight": false,
+   "highlight": true,
    "venue": "Marina Bay Sands Expo and Convention Centre"
   },
   {
-   "id": "btsrave",
+   "id": "pdd-festival",
    "cat": "different",
-   "name": "BTS THE CITY Rave & Drone Party",
+   "name": "Punggol Digital District Opening Festival",
    "place": {
-    "en": "Palawan Green, Sentosa",
-    "zh": "Palawan Green, Sentosa",
-    "ms": "Palawan Green, Sentosa"
+    "en": "Punggol Digital District, by Punggol Coast MRT",
+    "zh": "榜鹅数码园区（榜鹅海岸地铁站旁）",
+    "ms": "Punggol Digital District, berhampiran MRT Punggol Coast"
    },
-   "lat": 1.249,
-   "lng": 103.819,
-   "start": "2026-12-18",
-   "end": "2026-12-20",
-   "time": "Evenings",
+   "lat": 1.4086,
+   "lng": 103.9105,
+   "start": "2026-12-11",
+   "end": "2026-12-13",
+   "time": "10am–10pm · drone show 13 Dec 8.30pm",
    "price": {
-    "t": "see"
+    "t": "free"
    },
-   "url": "https://www.klook.com/en-SG/blog/things-to-do-this-weekend-singapore/",
-   "source": "Klook",
+   "url": "https://www.bykido.com/blogs/events-and-activities/new-things-for-families-to-do-in-december-2026-in-singapore",
+   "source": "BYKidO",
    "desc": {
-    "en": "Beach rave and drone show for BTS fans on Sentosa.",
-    "zh": "圣淘沙海滩上的 BTS 粉丝派对和无人机表演。",
-    "ms": "Parti pantai dan pertunjukan dron untuk peminat BTS di Sentosa."
+    "en": "Three days of workshops, weekend brews and a closing drone show to open Punggol's new tech quarter.",
+    "zh": "三天的工作坊、周末啤酒市集和压轴无人机表演，庆祝榜鹅新园区开幕。",
+    "ms": "Tiga hari bengkel, pasar minuman hujung minggu dan pertunjukan dron untuk pembukaan daerah baharu Punggol."
    },
    "highlight": false,
-   "venue": "Palawan Green Sentosa"
+   "venue": "Punggol Digital District"
+  },
+  {
+   "id": "bts-supertrees",
+   "cat": "different",
+   "name": "BTS THE CITY Supertrees Light & Music Show",
+   "place": {
+    "en": "Supertree Grove, Gardens by the Bay",
+    "zh": "滨海湾花园擎天大树",
+    "ms": "Supertree Grove, Gardens by the Bay"
+   },
+   "lat": 1.2816,
+   "lng": 103.8636,
+   "start": "2026-12-12",
+   "end": "2026-12-22",
+   "time": "9.35pm nightly",
+   "price": {
+    "t": "free"
+   },
+   "url": "https://thenewageparents.com/gardens-by-the-bay-supertrees-bts-experience/",
+   "source": "The New Age Parents",
+   "desc": {
+    "en": "The Supertrees pulse and glow in time with tracks from the Arirang album each night.",
+    "zh": "每晚擎天大树随着 Arirang 专辑的歌曲闪烁变换灯光。",
+    "ms": "Setiap malam Supertree bergemerlapan mengikut lagu-lagu album Arirang."
+   },
+   "highlight": true,
+   "venue": "Supertree Grove"
+  },
+  {
+   "id": "xmaseve-party",
+   "cat": "different",
+   "name": "Great Christmas Eve Street Party",
+   "place": {
+    "en": "Orchard Road, ION Orchard to Ngee Ann City",
+    "zh": "乌节路（ION Orchard 至义安城）",
+    "ms": "Orchard Road, ION Orchard hingga Ngee Ann City"
+   },
+   "lat": 1.3033,
+   "lng": 103.8332,
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "time": "8pm–12.15am",
+   "price": {
+    "t": "free"
+   },
+   "url": "https://christmas.orchardroad.org/event-highlights/",
+   "source": "Christmas on A Great Street",
+   "desc": {
+    "en": "Orchard Road goes car-free for live music, DJs, street performers and a midnight Christmas countdown.",
+    "zh": "乌节路封路变身派对街，有现场音乐、DJ、街头表演和午夜圣诞倒数。",
+    "ms": "Orchard Road ditutup kepada kenderaan untuk muzik langsung, DJ, persembahan jalanan dan kiraan detik Krismas."
+   },
+   "highlight": false,
+   "venue": "ION Orchard"
   }
  ]
 }
