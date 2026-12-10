@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:15:54+08:00",
+ "updated": "2026-12-11T00:16:52+08:00",
  "events": [
   {
    "id": "sengkang-pm",
@@ -218,61 +218,6 @@
    "venue": "Esplanade - Theatres on the Bay"
   },
   {
-   "id": "six60",
-   "cat": "concert",
-   "name": "Six60",
-   "place": {
-    "en": "*SCAPE Ground Theatre",
-    "zh": "*SCAPE Ground Theatre",
-    "ms": "*SCAPE Ground Theatre"
-   },
-   "lat": 1.301,
-   "lng": 103.8355,
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "time": "8pm",
-   "price": {
-    "t": "see"
-   },
-   "url": "https://www.bandwagon.asia/articles/new-zealand-sensation-six60-to-make-singapore-debut-with-right-here-right-now-asia-tour-this-december",
-   "source": "Bandwagon",
-   "desc": {
-    "en": "New Zealand band live near Orchard Road.",
-    "zh": "新西兰乐队在乌节路附近现场演出。",
-    "ms": "Kumpulan New Zealand secara langsung dekat Orchard Road."
-   },
-   "highlight": false,
-   "venue": "*SCAPE"
-  },
-  {
-   "id": "wolfalice",
-   "cat": "concert",
-   "name": "Wolf Alice",
-   "place": {
-    "en": "Fort Canning Green, Fort Canning Park",
-    "zh": "福康宁公园 Fort Canning Green",
-    "ms": "Fort Canning Green, Taman Fort Canning"
-   },
-   "lat": 1.2945,
-   "lng": 103.846,
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "time": "8pm",
-   "price": {
-    "t": "from",
-    "v": 158
-   },
-   "url": "https://lamcpresents.com/wolf-alice-live-in-singapore/",
-   "source": "Bandwagon",
-   "desc": {
-    "en": "The British indie-rock band plays an open-air night on the lawn at Fort Canning.",
-    "zh": "英国独立摇滚乐队在福康宁草坪上带来一场露天演出。",
-    "ms": "Kumpulan indie-rock British ini beraksi di padang terbuka Fort Canning."
-   },
-   "highlight": true,
-   "venue": "Fort Canning Park"
-  },
-  {
    "id": "sso-xmas",
    "cat": "concert",
    "name": "SSO Christmas Concert",
@@ -329,34 +274,6 @@
    "venue": "Fort Canning Park"
   },
   {
-   "id": "numberblocks",
-   "cat": "concert",
-   "name": "Numberblocks Musical: The Second Story",
-   "place": {
-    "en": "Sands Theatre, Marina Bay Sands",
-    "zh": "滨海湾金沙剧院",
-    "ms": "Teater Sands, Marina Bay Sands"
-   },
-   "lat": 1.284,
-   "lng": 103.8592,
-   "start": "2026-12-16",
-   "end": "2026-12-20",
-   "time": "16–18 Dec 3pm & 7pm · 19–20 Dec from 11am",
-   "price": {
-    "t": "from",
-    "v": 58
-   },
-   "url": "https://littlebigreddot.com/numberblocks-musical-the-second-story-sands-theatre-december-2026/",
-   "source": "Little Big Red Dot",
-   "desc": {
-    "en": "A sing-along stage show where the counting-block characters turn maths into songs for young kids.",
-    "zh": "数字积木角色登台载歌载舞，让小朋友在歌声中学数学。",
-    "ms": "Persembahan pentas yang mengajak kanak-kanak menyanyi sambil watak blok nombor menjadikan matematik satu lagu."
-   },
-   "highlight": false,
-   "venue": "Sands Theatre"
-  },
-  {
    "id": "bts",
    "cat": "concert",
    "name": "BTS World Tour ‘Arirang’",
@@ -384,32 +301,32 @@
    "venue": "National Stadium Singapore"
   },
   {
-   "id": "evangelion",
+   "id": "nathania-ong",
    "cat": "concert",
-   "name": "Yoko Takahashi Evangelion Live",
+   "name": "On My Own: Nathania Ong with the Singapore Symphony",
    "place": {
-    "en": "Capitol Theatre",
-    "zh": "Capitol Theatre",
-    "ms": "Capitol Theatre"
+    "en": "Esplanade Concert Hall",
+    "zh": "滨海艺术中心音乐厅",
+    "ms": "Dewan Konsert Esplanade"
    },
-   "lat": 1.2931,
-   "lng": 103.851,
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "time": "7pm",
+   "lat": 1.2898,
+   "lng": 103.8555,
+   "start": "2026-12-17",
+   "end": "2026-12-18",
+   "time": "7:30pm",
    "price": {
     "t": "from",
-    "v": 168
+    "v": 28
    },
-   "url": "https://www.sistic.com.sg/events/evangelion1226",
-   "source": "SISTIC",
+   "url": "https://www.sso.org.sg/whats-on/pops-nathania-ong-musicals",
+   "source": "Singapore Symphony Orchestra",
    "desc": {
-    "en": "The voice behind the Evangelion theme songs, live in Singapore.",
-    "zh": "《新世纪福音战士》主题曲原唱现场演出。",
-    "ms": "Penyanyi lagu tema Evangelion, secara langsung di Singapura."
+    "en": "Singapore-born West End singer Nathania Ong performs musical theatre favourites with the orchestra.",
+    "zh": "新加坡出生的西区歌手Nathania Ong与乐团合作演唱音乐剧名曲。",
+    "ms": "Penyanyi West End kelahiran Singapura, Nathania Ong, menyanyikan lagu teater muzikal bersama orkestra."
    },
    "highlight": false,
-   "venue": "Capitol Theatre"
+   "venue": "Esplanade Concert Hall"
   },
   {
    "id": "messiah",
@@ -496,6 +413,33 @@
    "venue": "Marina Bay Sands Expo and Convention Centre"
   },
   {
+   "id": "sentosa-countdown",
+   "cat": "concert",
+   "name": "Sentosa NYE Countdown with TAEMIN",
+   "place": {
+    "en": "Siloso Beach, Sentosa",
+    "zh": "圣淘沙西乐索海滩",
+    "ms": "Pantai Siloso, Sentosa"
+   },
+   "lat": 1.2559,
+   "lng": 103.8106,
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": "Gates 4pm; fireworks midnight",
+   "price": {
+    "t": "see"
+   },
+   "url": "https://bandwagon.asia/articles/taemin-headlines-free-sentosa-nye-countdown-with-benjamin-kheng-shazza-micappella-whylucas-more",
+   "source": "Bandwagon",
+   "desc": {
+    "en": "K-pop star TAEMIN headlines a beach countdown party with local acts and midnight fireworks.",
+    "zh": "K-pop明星泰民领衔海滩跨年派对，还有本地歌手演出和午夜烟花。",
+    "ms": "Bintang K-pop TAEMIN mengetuai pesta kira detik di pantai bersama artis tempatan dan bunga api tengah malam."
+   },
+   "highlight": false,
+   "venue": "Siloso Beach"
+  },
+  {
    "id": "supermario",
    "cat": "popup",
    "name": "Super Mario Holiday Power-Up",
@@ -548,6 +492,33 @@
    },
    "highlight": false,
    "venue": "Ngee Ann City"
+  },
+  {
+   "id": "ralphlauren-mbs",
+   "cat": "popup",
+   "name": "Ralph Lauren Holiday Experience",
+   "place": {
+    "en": "Event Plaza, The Shoppes at Marina Bay Sands",
+    "zh": "滨海湾金沙购物商城活动广场",
+    "ms": "Event Plaza, The Shoppes at Marina Bay Sands"
+   },
+   "lat": 1.2834,
+   "lng": 103.8591,
+   "start": "2026-11-17",
+   "end": "2026-12-26",
+   "time": "10am–10pm",
+   "price": {
+    "t": "free"
+   },
+   "url": "https://www.marinabaysands.com/content/dam/marinabaysands/company-information/media-centre/press-releases-and-factsheets/2026/nov/marina-bay-sands-welcomes-a-festive-season-wrapped-in-magic.pdf",
+   "source": "Marina Bay Sands",
+   "desc": {
+    "en": "A wintry pop-up with an ice-skating rink and wreath-making; register online in advance.",
+    "zh": "冬日主题快闪，有溜冰场和花环制作，需提前网上登记。",
+    "ms": "Pop-up bertema musim sejuk dengan gelanggang luncur ais dan buat kalungan; daftar dalam talian dahulu."
+   },
+   "highlight": false,
+   "venue": "Marina Bay Sands"
   },
   {
    "id": "capitol-market",
@@ -605,31 +576,31 @@
    "venue": "Gardens by the Bay"
   },
   {
-   "id": "ikea",
+   "id": "harrypotter-jewel",
    "cat": "popup",
-   "name": "IKEA Christmas Vinterland Market",
+   "name": "Harry Potter – Mahou Dokoro pop-up store",
    "place": {
-    "en": "IKEA Tampines, Level 3",
-    "zh": "IKEA Tampines, Level 3",
-    "ms": "IKEA Tampines, Level 3"
+    "en": "Jewel Changi Airport, #04-230",
+    "zh": "星耀樟宜 #04-230",
+    "ms": "Jewel Changi Airport, #04-230"
    },
-   "lat": 1.3743,
-   "lng": 103.9325,
-   "start": "2026-12-04",
-   "end": "2026-12-20",
-   "time": "Fri–Sun",
+   "lat": 1.3602,
+   "lng": 103.9897,
+   "start": "2026-12-02",
+   "end": "2027-02-28",
+   "time": "10am–10pm",
    "price": {
     "t": "free"
    },
-   "url": "https://www.ikea.com/sg/en/campaigns/christmas/",
-   "source": "IKEA",
+   "url": "https://www.jewelchangiairport.com/en/shop/harry-potter---mahou-dokoro.html",
+   "source": "Jewel Changi Airport",
    "desc": {
-    "en": "IKEA’s Christmas market on Friday-to-Sunday weekends, with Santa visits too.",
-    "zh": "IKEA 淡滨尼的周末圣诞市集（周五至周日），还有圣诞老人见面会。",
-    "ms": "Pasar Krismas IKEA setiap Jumaat hingga Ahad, dengan kunjungan Santa."
+    "en": "Singapore's first Harry Potter pop-up shop, stocked with wizarding-world merchandise.",
+    "zh": "新加坡首家哈利·波特快闪店，售卖魔法世界周边商品。",
+    "ms": "Kedai pop-up Harry Potter pertama di Singapura dengan barangan dunia sihir."
    },
    "highlight": false,
-   "venue": "IKEA Tampines"
+   "venue": "Jewel Changi Airport"
   },
   {
    "id": "worldxmas",
@@ -657,34 +628,6 @@
    },
    "highlight": true,
    "venue": "Fort Canning Park"
-  },
-  {
-   "id": "beautyfiesta",
-   "cat": "popup",
-   "name": "Beauty Fiesta Christmas 2026",
-   "place": {
-    "en": "Singapore Expo Hall 5B",
-    "zh": "新加坡博览中心 5B 馆",
-    "ms": "Dewan 5B, Singapore Expo"
-   },
-   "lat": 1.3352,
-   "lng": 103.962,
-   "start": "2026-12-11",
-   "end": "2026-12-20",
-   "time": "10am–9pm · 11–13 & 17–20 Dec",
-   "price": {
-    "t": "from",
-    "v": 10
-   },
-   "url": "https://www.beautyfiesta.com.sg/",
-   "source": "MissLobang",
-   "desc": {
-    "en": "A big beauty sale with hundreds of skincare and make-up brands at deep year-end discounts.",
-    "zh": "数百个护肤和彩妆品牌齐聚的大型美妆特卖会，年末折扣多多。",
-    "ms": "Jualan kecantikan besar dengan ratusan jenama penjagaan kulit dan solekan pada harga potongan hujung tahun."
-   },
-   "highlight": false,
-   "venue": "Singapore EXPO"
   },
   {
    "id": "twilight",
@@ -739,34 +682,6 @@
    },
    "highlight": false,
    "venue": "Suntec Singapore Convention & Exhibition Centre"
-  },
-  {
-   "id": "zoolympix",
-   "cat": "different",
-   "name": "Zoolympix at Mandai",
-   "place": {
-    "en": "Mandai Wildlife East, East Lawn",
-    "zh": "万礼野生动物园东区草坪",
-    "ms": "Halaman Timur, Mandai Wildlife East"
-   },
-   "lat": 1.4045,
-   "lng": 103.7905,
-   "start": "2026-11-07",
-   "end": "2027-01-03",
-   "time": "10am–7pm",
-   "price": {
-    "t": "from",
-    "v": 20
-   },
-   "url": "https://www.mandai.com/en/discover-mandai/events/zoolympix.html",
-   "source": "Little Big Red Dot",
-   "desc": {
-    "en": "Kids take on ten animal-inspired sports challenges and earn a medal at this festive play village.",
-    "zh": "孩子们在节日游乐村挑战十项以动物为灵感的运动项目并赢取奖牌。",
-    "ms": "Kanak-kanak menyahut sepuluh cabaran sukan berinspirasikan haiwan dan memenangi pingat."
-   },
-   "highlight": false,
-   "venue": "Mandai Wildlife Reserve"
   },
   {
    "id": "trainshow",
@@ -933,6 +848,61 @@
    "venue": "Supertree Grove"
   },
   {
+   "id": "studio-ghibli",
+   "cat": "different",
+   "name": "The Story of Studio Ghibli",
+   "place": {
+    "en": "West Lawn, Gardens by the Bay",
+    "zh": "滨海湾花园西草坪",
+    "ms": "West Lawn, Gardens by the Bay"
+   },
+   "lat": 1.2826,
+   "lng": 103.8625,
+   "start": "2026-12-19",
+   "end": "2027-07-04",
+   "time": "10am–7pm",
+   "price": {
+    "t": "from",
+    "v": 39
+   },
+   "url": "https://thehoneycombers.com/singapore/the-story-of-studio-ghibli-exhibition-singapore/",
+   "source": "Honeycombers",
+   "desc": {
+    "en": "A world-premiere walk-through exhibition that takes you through the worlds of Studio Ghibli's films.",
+    "zh": "全球首展的沉浸式展览，带你走进吉卜力工作室的电影世界。",
+    "ms": "Pameran sulung dunia yang membawa anda melalui dunia filem-filem Studio Ghibli."
+   },
+   "highlight": true,
+   "venue": "Gardens by the Bay"
+  },
+  {
+   "id": "pacx-nights",
+   "cat": "different",
+   "name": "PACX Nights",
+   "place": {
+    "en": "Bayfront Event Space, beside Marina Bay Sands",
+    "zh": "滨海湾金沙旁的Bayfront活动场地",
+    "ms": "Bayfront Event Space, sebelah Marina Bay Sands"
+   },
+   "lat": 1.282,
+   "lng": 103.8617,
+   "start": "2026-12-23",
+   "end": "2026-12-31",
+   "time": "Evenings",
+   "price": {
+    "t": "free"
+   },
+   "url": "https://www.ura.gov.sg/news/media/pr26-82/",
+   "source": "URA",
+   "desc": {
+    "en": "A free Asian pop-culture festival by the bay with food, music, gaming, fandom and style zones.",
+    "zh": "海湾边的免费亚洲流行文化节，设有美食、音乐、游戏、粉丝和潮流区。",
+    "ms": "Pesta budaya pop Asia percuma di tepi teluk dengan zon makanan, muzik, permainan, peminat dan gaya."
+   },
+   "highlight": false,
+   "venue": "Bayfront Event Space"
+  },
+  {
    "id": "xmaseve-party",
    "cat": "different",
    "name": "Great Christmas Eve Street Party",
@@ -958,6 +928,33 @@
    },
    "highlight": false,
    "venue": "ION Orchard"
+  },
+  {
+   "id": "countdown-fireworks",
+   "cat": "different",
+   "name": "Marina Bay Singapore Countdown 2027",
+   "place": {
+    "en": "Marina Bay waterfront",
+    "zh": "滨海湾海滨",
+    "ms": "Pinggir air Marina Bay"
+   },
+   "lat": 1.2853,
+   "lng": 103.858,
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": "Fireworks from 10:30pm",
+   "price": {
+    "t": "free"
+   },
+   "url": "https://www.ura.gov.sg/news/media/pr26-82/",
+   "source": "URA",
+   "desc": {
+    "en": "Ring in 2027 with a four-part fireworks show over the bay that starts at 10:30pm and runs past midnight.",
+    "zh": "以四段式烟花秀迎接2027年，晚上10点半开始，一直持续到午夜之后。",
+    "ms": "Sambut 2027 dengan pertunjukan bunga api empat babak di teluk, bermula 10.30 malam hingga lepas tengah malam."
+   },
+   "highlight": false,
+   "venue": "The Promontory @ Marina Bay"
   }
  ]
 }
