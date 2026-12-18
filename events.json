@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T00:25:54+08:00",
+  "updated": "2026-12-19T00:20:00+08:00",
   "events": [
     {
       "id": "tampines-pm",
@@ -219,34 +219,6 @@
       "venue": "National Stadium Singapore"
     },
     {
-      "id": "nathania-ong",
-      "cat": "concert",
-      "name": "On My Own: Nathania Ong with the Singapore Symphony",
-      "place": {
-        "en": "Esplanade Concert Hall",
-        "zh": "滨海艺术中心音乐厅",
-        "ms": "Dewan Konsert Esplanade"
-      },
-      "lat": 1.2898,
-      "lng": 103.8555,
-      "start": "2026-12-17",
-      "end": "2026-12-18",
-      "time": "7:30pm",
-      "price": {
-        "t": "from",
-        "v": 28
-      },
-      "url": "https://www.sso.org.sg/whats-on/pops-nathania-ong-musicals",
-      "source": "Singapore Symphony Orchestra",
-      "desc": {
-        "en": "Singapore-born West End singer Nathania Ong performs musical theatre favourites with the orchestra.",
-        "zh": "新加坡出生的西区歌手Nathania Ong与乐团合作演唱音乐剧名曲。",
-        "ms": "Penyanyi West End kelahiran Singapura, Nathania Ong, menyanyikan lagu teater muzikal bersama orkestra."
-      },
-      "highlight": false,
-      "venue": "Esplanade Concert Hall"
-    },
-    {
       "id": "messiah",
       "cat": "concert",
       "name": "Bach Collegium Japan: Handel's Messiah",
@@ -331,6 +303,34 @@
       "venue": "Marina Bay Sands Expo and Convention Centre"
     },
     {
+      "id": "kallang-countdown",
+      "cat": "concert",
+      "name": "The Kallang Countdown 2027 Concert",
+      "place": {
+        "en": "Stadium Roar, The Kallang",
+        "zh": "加冷体育中心 Stadium Roar",
+        "ms": "Stadium Roar, The Kallang"
+      },
+      "lat": 1.3029,
+      "lng": 103.8752,
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "time": "Evening till midnight",
+      "price": {
+        "t": "from",
+        "v": 28
+      },
+      "url": "https://www.thekallang.com.sg/en/things-to-do/events/the-kallang-countdown-2027-concert.html",
+      "source": "Bandwagon",
+      "desc": {
+        "en": "K-pop group HIGHLIGHT leads a New Year's Eve bill with MIMIFLY, Yung Raja and more.",
+        "zh": "韩国男团 HIGHLIGHT 领衔跨年演唱会，同台还有 MIMIFLY、Yung Raja 等。",
+        "ms": "Kumpulan K-pop HIGHLIGHT mengetuai konsert malam Tahun Baharu bersama MIMIFLY, Yung Raja dan lain-lain."
+      },
+      "highlight": false,
+      "venue": "Singapore Sports Hub"
+    },
+    {
       "id": "sentosa-countdown",
       "cat": "concert",
       "name": "Sentosa NYE Countdown with TAEMIN",
@@ -358,32 +358,32 @@
       "venue": "Siloso Beach"
     },
     {
-      "id": "kallang-countdown",
+      "id": "cao-yang",
       "cat": "concert",
-      "name": "The Kallang Countdown 2027 Concert",
+      "name": "Cao Yang “For Your Eyes Only” Live in Singapore",
       "place": {
-        "en": "Stadium Roar, The Kallang",
-        "zh": "加冷体育中心 Stadium Roar",
-        "ms": "Stadium Roar, The Kallang"
+        "en": "Resorts World Ballroom, Sentosa",
+        "zh": "圣淘沙名胜世界宴会厅",
+        "ms": "Resorts World Ballroom, Sentosa"
       },
-      "lat": 1.3029,
-      "lng": 103.8752,
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "time": "Evening till midnight",
+      "lat": 1.2565,
+      "lng": 103.8203,
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "time": "6pm",
       "price": {
         "t": "from",
-        "v": 28
+        "v": 68
       },
-      "url": "https://www.thekallang.com.sg/en/things-to-do/events/the-kallang-countdown-2027-concert.html",
+      "url": "https://www.bandwagon.asia/articles/cao-yang-announces-first-solo-singapore-concert-at-resorts-world-sentosa",
       "source": "Bandwagon",
       "desc": {
-        "en": "K-pop group HIGHLIGHT leads a New Year's Eve bill with MIMIFLY, Yung Raja and more.",
-        "zh": "韩国男团 HIGHLIGHT 领衔跨年演唱会，同台还有 MIMIFLY、Yung Raja 等。",
-        "ms": "Kumpulan K-pop HIGHLIGHT mengetuai konsert malam Tahun Baharu bersama MIMIFLY, Yung Raja dan lain-lain."
+        "en": "Singer Cao Yang plays his first solo concert in Singapore to kick off the new year.",
+        "zh": "曹杨在新加坡举行首场个人演唱会，为新年揭开序幕。",
+        "ms": "Penyanyi Cao Yang mengadakan konsert solo pertamanya di Singapura untuk membuka tahun baharu."
       },
       "highlight": false,
-      "venue": "Singapore Sports Hub"
+      "venue": "Resorts World Ballroom"
     },
     {
       "id": "jaychou",
@@ -491,35 +491,8 @@
         "zh": "海湾旁的冬日 Polo 熊快闪店，有小型溜冰场和花圈制作，需先免费预约。",
         "ms": "Pop-up musim sejuk Polo Bear di tepi teluk dengan gelanggang ais kecil dan bengkel kalungan – tempah slot percuma dahulu."
       },
-      "highlight": true,
-      "venue": "Marina Bay Sands Event Plaza"
-    },
-    {
-      "id": "capitol-market",
-      "cat": "popup",
-      "name": "Capitol Singapore Christmas Market",
-      "place": {
-        "en": "Capitol Singapore outdoor plaza",
-        "zh": "首都新加坡户外广场",
-        "ms": "Plaza luar Capitol Singapore"
-      },
-      "lat": 1.2934,
-      "lng": 103.8515,
-      "start": "2026-11-27",
-      "end": "2026-12-27",
-      "time": "12pm–9pm · snowfall 7pm–9pm",
-      "price": {
-        "t": "free"
-      },
-      "url": "https://thehoneycombers.com/singapore/capitol-singapore-chijmes-christmas-2026/",
-      "source": "Honeycombers",
-      "desc": {
-        "en": "Browse local crafts and handmade gifts, then stay for weekend carolling under the Singing Tree.",
-        "zh": "选购本地手工艺品和礼物，周末还能在“歌唱圣诞树”下听报佳音。",
-        "ms": "Beli kraf tempatan dan hadiah buatan tangan, kemudian dengar nyanyian Krismas di Singing Tree pada hujung minggu."
-      },
       "highlight": false,
-      "venue": "Capitol Singapore"
+      "venue": "Marina Bay Sands Event Plaza"
     },
     {
       "id": "wonderland",
@@ -548,6 +521,33 @@
       },
       "highlight": true,
       "venue": "Gardens by the Bay"
+    },
+    {
+      "id": "harry-potter-jewel",
+      "cat": "popup",
+      "name": "Harry Potter – Mahou Dokoro Pop-up",
+      "place": {
+        "en": "Jewel Changi Airport, #04-230",
+        "zh": "星耀樟宜 #04-230",
+        "ms": "Jewel Changi Airport, #04-230"
+      },
+      "lat": 1.3602,
+      "lng": 103.9897,
+      "start": "2026-12-02",
+      "end": "2027-02-28",
+      "time": "10am–10pm",
+      "price": {
+        "t": "free"
+      },
+      "url": "https://www.jewelchangiairport.com/en/shop/harry-potter---mahou-dokoro.html",
+      "source": "Jewel Changi Airport",
+      "desc": {
+        "en": "Singapore's first Harry Potter Mahou Dokoro shop is packed with wizarding merch, from wands to house scarves.",
+        "zh": "新加坡首家哈利·波特魔法商店快闪店，魔杖、学院围巾等周边应有尽有。",
+        "ms": "Kedai pop-up Harry Potter Mahou Dokoro pertama di Singapura penuh dengan barangan dunia sihir, dari tongkat hingga skarf asrama."
+      },
+      "highlight": true,
+      "venue": "Jewel Changi Airport"
     },
     {
       "id": "worldxmas",
@@ -605,6 +605,33 @@
       "venue": "Resorts World Sentosa"
     },
     {
+      "id": "ikea-vinterland",
+      "cat": "popup",
+      "name": "IKEA Christmas Vinterland Market",
+      "place": {
+        "en": "IKEA Tampines, Level 3",
+        "zh": "宜家淡滨尼 3 楼",
+        "ms": "IKEA Tampines, Aras 3"
+      },
+      "lat": 1.3739,
+      "lng": 103.9311,
+      "start": "2026-12-18",
+      "end": "2026-12-20",
+      "time": "1pm–9pm",
+      "price": {
+        "t": "free"
+      },
+      "url": "https://www.ikea.com/sg/en/campaigns/christmas/",
+      "source": "Little Big Red Dot",
+      "desc": {
+        "en": "A festive weekend market indoors plus food trucks outside the Tampines store.",
+        "zh": "淡滨尼宜家的周末节日市集，户外还有美食车。",
+        "ms": "Pasar perayaan hujung minggu di dalam kedai IKEA Tampines serta trak makanan di luar."
+      },
+      "highlight": false,
+      "venue": "IKEA Tampines"
+    },
+    {
       "id": "twilight",
       "cat": "popup",
       "name": "Twilight: Flea & Feast",
@@ -630,33 +657,6 @@
       },
       "highlight": false,
       "venue": "Suntec Singapore Convention & Exhibition Centre"
-    },
-    {
-      "id": "ikea-vinterland",
-      "cat": "popup",
-      "name": "IKEA Christmas Vinterland Market",
-      "place": {
-        "en": "IKEA Tampines, Level 3",
-        "zh": "宜家淡滨尼 3 楼",
-        "ms": "IKEA Tampines, Aras 3"
-      },
-      "lat": 1.3739,
-      "lng": 103.9311,
-      "start": "2026-12-18",
-      "end": "2026-12-20",
-      "time": "1pm–9pm",
-      "price": {
-        "t": "free"
-      },
-      "url": "https://www.ikea.com/sg/en/campaigns/christmas/",
-      "source": "Little Big Red Dot",
-      "desc": {
-        "en": "A festive weekend market indoors plus food trucks outside the Tampines store.",
-        "zh": "淡滨尼宜家的周末节日市集，户外还有美食车。",
-        "ms": "Pasar perayaan hujung minggu di dalam kedai IKEA Tampines serta trak makanan di luar."
-      },
-      "highlight": true,
-      "venue": "IKEA Tampines"
     },
     {
       "id": "mercury-festival",
@@ -686,6 +686,61 @@
       "venue": "Suntec Singapore Convention & Exhibition Centre"
     },
     {
+      "id": "pokexciting",
+      "cat": "different",
+      "name": "PokéXciting! Pokémon 30th Anniversary Displays",
+      "place": {
+        "en": "Jewel Changi Airport, Levels 1–2",
+        "zh": "星耀樟宜 1–2楼",
+        "ms": "Jewel Changi Airport, Aras 1–2"
+      },
+      "lat": 1.3602,
+      "lng": 103.9897,
+      "start": "2026-11-03",
+      "end": "2027-01-31",
+      "time": "10am–11pm",
+      "price": {
+        "t": "free"
+      },
+      "url": "https://www.changiairport.com/en/happenings/events-directory/pokemon-30th-anniversary-pokexciting-and-pokegenic-displays.html",
+      "source": "Changi Airport",
+      "desc": {
+        "en": "Hunt for giant Pokémon installations and photo spots around Jewel's Forest Valley to mark the franchise's 30th birthday.",
+        "zh": "在星耀樟宜森林谷寻找巨型宝可梦装置和拍照点，一起庆祝宝可梦30周年。",
+        "ms": "Cari instalasi Pokémon gergasi dan sudut bergambar di sekitar Forest Valley Jewel sempena ulang tahun ke-30 Pokémon."
+      },
+      "highlight": false,
+      "venue": "Jewel Changi Airport"
+    },
+    {
+      "id": "zoolympix",
+      "cat": "different",
+      "name": "Zoolympix: Stars of Mandai",
+      "place": {
+        "en": "Mandai Wildlife East Lawn",
+        "zh": "万态野生动物保育区东草坪",
+        "ms": "East Lawn, Mandai Wildlife"
+      },
+      "lat": 1.4043,
+      "lng": 103.793,
+      "start": "2026-11-07",
+      "end": "2027-01-03",
+      "time": "10am–7pm",
+      "price": {
+        "t": "from",
+        "v": 20
+      },
+      "url": "https://littlebigreddot.com/zoolympix-2026-mandai-kids/",
+      "source": "Little Big Red Dot",
+      "desc": {
+        "en": "Kids aged 3 to 12 take on animal-inspired challenges in a festive village, with extra outposts inside the Mandai parks.",
+        "zh": "3至12岁孩子在节日村里挑战以动物为灵感的关卡，各园区内还有更多站点。",
+        "ms": "Kanak-kanak berumur 3 hingga 12 tahun menyahut cabaran berinspirasikan haiwan di kampung perayaan, dengan pos tambahan di taman-taman Mandai."
+      },
+      "highlight": false,
+      "venue": "Mandai Wildlife Reserve"
+    },
+    {
       "id": "trainshow",
       "cat": "different",
       "name": "Christmas Train Show",
@@ -712,34 +767,6 @@
       },
       "highlight": false,
       "venue": "Flower Dome"
-    },
-    {
-      "id": "river-of-luck",
-      "cat": "different",
-      "name": "River of Luck",
-      "place": {
-        "en": "Clarke Quay Jetty",
-        "zh": "克拉码头码头",
-        "ms": "Jeti Clarke Quay"
-      },
-      "lat": 1.2893,
-      "lng": 103.8467,
-      "start": "2026-11-20",
-      "end": "2027-01-31",
-      "time": "Fri 7pm & 8.45pm · Sat–Sun 6pm & 7.45pm",
-      "price": {
-        "t": "from",
-        "v": 68
-      },
-      "url": "https://singaporerivercruise-online.globaltix.com/attraction/river-of-luck-126918",
-      "source": "Singapore River Cruise",
-      "desc": {
-        "en": "Live theatre that plays out around you on a bumboat drifting down the Singapore River.",
-        "zh": "在新加坡河上的驳船里上演的沉浸式现场戏剧。",
-        "ms": "Teater langsung yang berlangsung di sekeliling anda di atas bot tambang menyusuri Sungai Singapura."
-      },
-      "highlight": false,
-      "venue": "Clarke Quay Jetty"
     },
     {
       "id": "lelong",
@@ -822,34 +849,6 @@
       },
       "highlight": false,
       "venue": "IMBA Theatre"
-    },
-    {
-      "id": "pop-after-pop",
-      "cat": "different",
-      "name": "Pop after Pop: Art around Us",
-      "place": {
-        "en": "National Gallery Singapore",
-        "zh": "新加坡国家美术馆",
-        "ms": "Galeri Nasional Singapura"
-      },
-      "lat": 1.2903,
-      "lng": 103.8515,
-      "start": "2026-12-11",
-      "end": "2027-04-04",
-      "time": "10am–7pm",
-      "price": {
-        "t": "from",
-        "v": 15
-      },
-      "url": "https://www.nationalgallery.sg/sg/en/exhibitions/Pop-after-Pop-Art-around-Us.html",
-      "source": "Little Big Red Dot",
-      "desc": {
-        "en": "A new exhibition tracing pop art and how it shows up in everyday life.",
-        "zh": "全新展览探讨波普艺术及其在日常生活中的影子。",
-        "ms": "Pameran baharu tentang seni pop dan kehadirannya dalam kehidupan seharian."
-      },
-      "highlight": false,
-      "venue": "National Gallery Singapore"
     },
     {
       "id": "bts-supertrees",
