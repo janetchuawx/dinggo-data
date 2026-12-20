@@ -1,87 +1,6 @@
 {
-  "updated": "2026-12-19T00:20:00+08:00",
+  "updated": "2026-12-21T00:30:00+08:00",
   "events": [
-    {
-      "id": "tampines-pm",
-      "cat": "pasar",
-      "name": "Tampines MRT Pasar Malam",
-      "place": {
-        "en": "Next to Tampines MRT",
-        "zh": "淡滨尼地铁站旁",
-        "ms": "Di sebelah MRT Tampines"
-      },
-      "lat": 1.3536,
-      "lng": 103.9452,
-      "start": "2026-11-21",
-      "end": "2026-12-20",
-      "time": "12pm–10pm",
-      "price": {
-        "t": "see"
-      },
-      "url": "https://sethlui.com/?p=272122",
-      "source": "Seth Lui",
-      "desc": {
-        "en": "30 days of street food, drinks and live music beside Tampines MRT.",
-        "zh": "淡滨尼地铁站旁 30 天的街头美食、饮料和现场音乐。",
-        "ms": "30 hari makanan jalanan, minuman dan muzik langsung di sebelah MRT Tampines."
-      },
-      "highlight": true,
-      "venue": "Tampines Mall"
-    },
-    {
-      "id": "downtowneast",
-      "cat": "pasar",
-      "name": "Downtown East Weekend Bazaar",
-      "place": {
-        "en": "E!Avenue Level 1, Downtown East, Pasir Ris",
-        "zh": "E!Avenue Level 1, Downtown East, Pasir Ris",
-        "ms": "E!Avenue Level 1, Downtown East, Pasir Ris"
-      },
-      "lat": 1.3777,
-      "lng": 103.9547,
-      "start": "2026-12-04",
-      "end": "2026-12-20",
-      "time": "Fri–Sun, from 11am",
-      "price": {
-        "t": "free"
-      },
-      "url": "https://tcartel.sg/event/downtown-east-weekend-bazaar/",
-      "source": "T-Cartel",
-      "desc": {
-        "en": "Weekend bazaar stalls along the walkway at Downtown East, a short walk from Pasir Ris MRT.",
-        "zh": "白沙浮 Downtown East 走廊上的周末市集摊位，离白沙地铁站不远。",
-        "ms": "Gerai bazar hujung minggu di laluan Downtown East, dekat MRT Pasir Ris."
-      },
-      "highlight": false,
-      "venue": "Downtown East"
-    },
-    {
-      "id": "vantastic-bukittimah",
-      "cat": "pasar",
-      "name": "Vantastic Flea Market @ Bukit Timah Plaza",
-      "place": {
-        "en": "Bukit Timah Plaza",
-        "zh": "武吉知马广场",
-        "ms": "Bukit Timah Plaza"
-      },
-      "lat": 1.3393,
-      "lng": 103.7787,
-      "start": "2026-12-14",
-      "end": "2026-12-20",
-      "time": "Mall hours",
-      "price": {
-        "t": "free"
-      },
-      "url": "https://www.landnpop.com/calendar/vantastic-markets",
-      "source": "landnpop",
-      "desc": {
-        "en": "A week-long flea and lifestyle market with bargain stalls inside the mall.",
-        "zh": "为期一周的跳蚤及生活市集，商场内有不少平价摊位。",
-        "ms": "Pasar lambak dan gaya hidup selama seminggu dengan gerai murah di dalam pusat beli-belah."
-      },
-      "highlight": false,
-      "venue": "Bukit Timah Plaza"
-    },
     {
       "id": "woodlands-health-bazaar",
       "cat": "pasar",
@@ -106,7 +25,7 @@
         "zh": "连续三轮的午间市集，有小吃、手工艺品和饰品。",
         "ms": "Bazar tengah hari dengan makanan ringan, barangan buatan tangan dan aksesori dalam tiga pusingan."
       },
-      "highlight": false,
+      "highlight": true,
       "venue": "Woodlands Health"
     },
     {
@@ -162,34 +81,6 @@
       },
       "highlight": true,
       "venue": "Esplanade - Theatres on the Bay"
-    },
-    {
-      "id": "numberblocks",
-      "cat": "concert",
-      "name": "Numberblocks Musical: The Second Story",
-      "place": {
-        "en": "Sands Theatre, Marina Bay Sands",
-        "zh": "滨海湾金沙剧院",
-        "ms": "Teater Sands, Marina Bay Sands"
-      },
-      "lat": 1.2838,
-      "lng": 103.8596,
-      "start": "2026-12-16",
-      "end": "2026-12-20",
-      "time": "Wed–Fri 3pm & 7pm · Sat–Sun 11am, 2.30pm, 6pm",
-      "price": {
-        "t": "from",
-        "v": 58
-      },
-      "url": "https://www.marinabaysands.com/entertainment/shows/numberblocks-musical-the-second-story.html",
-      "source": "Marina Bay Sands",
-      "desc": {
-        "en": "The counting cartoon characters sing and dance on stage – a school-holiday treat for young kids.",
-        "zh": "数字积木卡通角色登上舞台载歌载舞，是小朋友的假期好节目。",
-        "ms": "Watak kartun mengira menyanyi dan menari di pentas – hiburan cuti sekolah untuk kanak-kanak."
-      },
-      "highlight": false,
-      "venue": "Sands Theatre"
     },
     {
       "id": "bts",
@@ -546,7 +437,7 @@
         "zh": "新加坡首家哈利·波特魔法商店快闪店，魔杖、学院围巾等周边应有尽有。",
         "ms": "Kedai pop-up Harry Potter Mahou Dokoro pertama di Singapura penuh dengan barangan dunia sihir, dari tongkat hingga skarf asrama."
       },
-      "highlight": true,
+      "highlight": false,
       "venue": "Jewel Changi Airport"
     },
     {
@@ -601,62 +492,8 @@
         "zh": "配合体育场演唱会，在圣淘沙举办为期一周的 BTS 粉丝聚集地。",
         "ms": "Tempat lepak peminat BTS selama seminggu di Sentosa, sempena konsert di stadium."
       },
-      "highlight": true,
+      "highlight": false,
       "venue": "Resorts World Sentosa"
-    },
-    {
-      "id": "ikea-vinterland",
-      "cat": "popup",
-      "name": "IKEA Christmas Vinterland Market",
-      "place": {
-        "en": "IKEA Tampines, Level 3",
-        "zh": "宜家淡滨尼 3 楼",
-        "ms": "IKEA Tampines, Aras 3"
-      },
-      "lat": 1.3739,
-      "lng": 103.9311,
-      "start": "2026-12-18",
-      "end": "2026-12-20",
-      "time": "1pm–9pm",
-      "price": {
-        "t": "free"
-      },
-      "url": "https://www.ikea.com/sg/en/campaigns/christmas/",
-      "source": "Little Big Red Dot",
-      "desc": {
-        "en": "A festive weekend market indoors plus food trucks outside the Tampines store.",
-        "zh": "淡滨尼宜家的周末节日市集，户外还有美食车。",
-        "ms": "Pasar perayaan hujung minggu di dalam kedai IKEA Tampines serta trak makanan di luar."
-      },
-      "highlight": false,
-      "venue": "IKEA Tampines"
-    },
-    {
-      "id": "twilight",
-      "cat": "popup",
-      "name": "Twilight: Flea & Feast",
-      "place": {
-        "en": "Suntec Singapore Convention Centre",
-        "zh": "Suntec Singapore Convention Centre",
-        "ms": "Suntec Singapore Convention Centre"
-      },
-      "lat": 1.2936,
-      "lng": 103.8572,
-      "start": "2026-12-18",
-      "end": "2026-12-20",
-      "time": "12pm–10pm",
-      "price": {
-        "t": "see"
-      },
-      "url": "https://www.landnpop.com/calendar/twilight-flea-and-feast",
-      "source": "landnpop",
-      "desc": {
-        "en": "Indoor flea market with halal food, local brands and family activities.",
-        "zh": "室内跳蚤市场：清真美食、本地品牌和亲子活动。",
-        "ms": "Pasar lambak dalam bangunan dengan makanan halal, jenama tempatan dan aktiviti keluarga."
-      },
-      "highlight": false,
-      "venue": "Suntec Singapore Convention & Exhibition Centre"
     },
     {
       "id": "mercury-festival",
@@ -874,7 +711,7 @@
         "zh": "每晚擎天大树随着 Arirang 专辑的歌曲闪烁变换灯光。",
         "ms": "Setiap malam Supertree bergemerlapan mengikut lagu-lagu album Arirang."
       },
-      "highlight": true,
+      "highlight": false,
       "venue": "Supertree Grove"
     },
     {
@@ -956,8 +793,146 @@
         "zh": "以四段式烟花秀迎接2027年，晚上10点半开始，一直持续到午夜之后。",
         "ms": "Sambut 2027 dengan pertunjukan bunga api empat babak di teluk, bermula 10.30 malam hingga lepas tengah malam."
       },
-      "highlight": false,
+      "highlight": true,
       "venue": "The Promontory @ Marina Bay"
+    },
+    {
+      "id": "capitol-xmas-market",
+      "cat": "popup",
+      "name": "Capitol Singapore Christmas Market",
+      "place": {
+        "en": "Capitol Singapore outdoor plaza",
+        "zh": "首都大厦户外广场",
+        "ms": "Plaza luar Capitol Singapore"
+      },
+      "lat": 1.2931,
+      "lng": 103.8513,
+      "start": "2026-11-27",
+      "end": "2026-12-27",
+      "time": "12pm–9pm",
+      "price": {
+        "t": "free"
+      },
+      "url": "https://thehoneycombers.com/singapore/capitol-singapore-chijmes-christmas-2026/",
+      "source": "Honeycombers",
+      "desc": {
+        "en": "An open-air festive market by City Hall with handmade accessories, apparel and local crafts for last-minute gifts.",
+        "zh": "市政厅旁的露天圣诞市集，售卖手工饰品、服装和本地工艺品，适合临时买礼物。",
+        "ms": "Pasar perayaan terbuka berhampiran City Hall dengan aksesori buatan tangan, pakaian dan kraf tempatan untuk hadiah saat akhir."
+      },
+      "highlight": false,
+      "venue": "Capitol Singapore"
+    },
+    {
+      "id": "xmas-eve-party",
+      "cat": "different",
+      "name": "Great Christmas Eve Street Party",
+      "place": {
+        "en": "Orchard Road (ION Orchard to Ngee Ann City)",
+        "zh": "乌节路（ION Orchard至义安城）",
+        "ms": "Orchard Road (ION Orchard ke Ngee Ann City)"
+      },
+      "lat": 1.3036,
+      "lng": 103.833,
+      "start": "2026-12-24",
+      "end": "2026-12-24",
+      "time": "8pm–12:15am",
+      "price": {
+        "t": "free"
+      },
+      "url": "https://christmas.orchardroad.org/event-highlights/",
+      "source": "Christmas on a Great Street",
+      "desc": {
+        "en": "Orchard Road closes to cars for a night of live music, DJs, street dance and food trucks, ending with a midnight countdown.",
+        "zh": "乌节路封路一晚，有现场音乐、DJ、街舞和美食车，午夜一起倒数迎圣诞。",
+        "ms": "Orchard Road ditutup kepada kereta untuk malam muzik langsung, DJ, tarian jalanan dan trak makanan, diakhiri kiraan detik tengah malam."
+      },
+      "highlight": true,
+      "venue": "ION Orchard"
+    },
+    {
+      "id": "pop-after-pop",
+      "cat": "different",
+      "name": "Pop after Pop: Art around Us",
+      "place": {
+        "en": "National Gallery Singapore",
+        "zh": "新加坡国家美术馆",
+        "ms": "Galeri Nasional Singapura"
+      },
+      "lat": 1.2903,
+      "lng": 103.8515,
+      "start": "2026-12-11",
+      "end": "2027-04-04",
+      "time": "10am–7pm",
+      "price": {
+        "t": "from",
+        "v": 15
+      },
+      "url": "https://www.nationalgallery.sg/sg/en/exhibitions/Pop-after-Pop-Art-around-Us.html",
+      "source": "National Gallery Singapore",
+      "desc": {
+        "en": "A huge, colourful pop art show of 200-plus works, from Western icons to Southeast Asian artists.",
+        "zh": "大型缤纷波普艺术展，展出两百多件作品，从西方名家到东南亚艺术家。",
+        "ms": "Pameran seni pop berwarna-warni dengan lebih 200 karya, daripada ikon Barat hingga artis Asia Tenggara."
+      },
+      "highlight": true,
+      "venue": "National Gallery Singapore"
+    },
+    {
+      "id": "hp-visions-of-magic",
+      "cat": "different",
+      "name": "Harry Potter: Visions of Magic",
+      "place": {
+        "en": "WEAVE, Resorts World Sentosa",
+        "zh": "圣淘沙名胜世界 WEAVE",
+        "ms": "WEAVE, Resorts World Sentosa"
+      },
+      "lat": 1.2563,
+      "lng": 103.821,
+      "start": "2026-11-01",
+      "end": "2027-02-28",
+      "time": "11am–10pm (last entry 8pm)",
+      "price": {
+        "t": "from",
+        "v": 48
+      },
+      "url": "https://www.rwsentosa.com/en/events/harry-potter-visions-of-magic",
+      "source": "Resorts World Sentosa",
+      "desc": {
+        "en": "Walk through glowing, interactive rooms inspired by the wizarding world in about an hour.",
+        "zh": "约一小时漫步于以魔法世界为灵感的互动灯光展厅。",
+        "ms": "Jelajahi bilik interaktif bercahaya yang diilhamkan dunia sihir dalam kira-kira sejam."
+      },
+      "highlight": false,
+      "venue": "Resorts World Sentosa"
+    },
+    {
+      "id": "eric-moo",
+      "cat": "concert",
+      "name": "Eric Moo: Our Journey Through 40 Years",
+      "place": {
+        "en": "Resorts World Convention Centre",
+        "zh": "圣淘沙名胜世界会议中心",
+        "ms": "Pusat Konvensyen Resorts World"
+      },
+      "lat": 1.257,
+      "lng": 103.8205,
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "time": "8pm",
+      "price": {
+        "t": "from",
+        "v": 88
+      },
+      "url": "https://bookmyshow.sg/en/events/wu-qi-xian-yi-qi-zou-guo-40-de-ri-zi-yan-chang-hui-eric-moo-our-journey-through-40-years-concert/ERICSG26",
+      "source": "BookMyShow / AsiaOne",
+      "desc": {
+        "en": "The Mandopop veteran marks four decades on stage with a night of his best-loved ballads.",
+        "zh": "华语乐坛常青树巫启贤以一晚经典情歌纪念出道四十年。",
+        "ms": "Penyanyi Mandopop veteran meraikan empat dekad di pentas dengan balada paling digemari."
+      },
+      "highlight": false,
+      "venue": "Resorts World Convention Centre"
     }
   ]
 }
