@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T00:30:00+08:00",
+  "updated": "2026-12-23T00:10:36+08:00",
   "events": [
     {
       "id": "woodlands-health-bazaar",
@@ -81,33 +81,6 @@
       },
       "highlight": true,
       "venue": "Esplanade - Theatres on the Bay"
-    },
-    {
-      "id": "bts",
-      "cat": "concert",
-      "name": "BTS World Tour ‘Arirang’",
-      "place": {
-        "en": "National Stadium",
-        "zh": "National Stadium",
-        "ms": "National Stadium"
-      },
-      "lat": 1.3044,
-      "lng": 103.8746,
-      "start": "2026-12-17",
-      "end": "2026-12-22",
-      "time": "7pm · 17, 19, 20, 22 Dec",
-      "price": {
-        "t": "soldout"
-      },
-      "url": "https://ticketmaster.sg/activity/detail/26sg_bts",
-      "source": "Ticketmaster",
-      "desc": {
-        "en": "Four nights of BTS at the National Stadium – take the bus or MRT, roads will be busy.",
-        "zh": "BTS 在国家体育场连开四场，交通繁忙，建议搭巴士或地铁。",
-        "ms": "Empat malam BTS di Stadium Nasional – naik bas atau MRT, jalan akan sesak."
-      },
-      "highlight": false,
-      "venue": "National Stadium Singapore"
     },
     {
       "id": "messiah",
@@ -468,34 +441,6 @@
       "venue": "Fort Canning Park"
     },
     {
-      "id": "bts-fan-village",
-      "cat": "popup",
-      "name": "BTS The City Arirang Fan Village",
-      "place": {
-        "en": "Resorts World Sentosa",
-        "zh": "圣淘沙名胜世界",
-        "ms": "Resorts World Sentosa"
-      },
-      "lat": 1.2555,
-      "lng": 103.8207,
-      "start": "2026-12-16",
-      "end": "2026-12-22",
-      "time": "11am–10pm",
-      "price": {
-        "t": "from",
-        "v": 10
-      },
-      "url": "https://thehoneycombers.com/singapore/bts-arirang-tour-attractions-singapore/",
-      "source": "Honeycombers",
-      "desc": {
-        "en": "A week-long BTS fan hangout on Sentosa timed with the stadium concerts.",
-        "zh": "配合体育场演唱会，在圣淘沙举办为期一周的 BTS 粉丝聚集地。",
-        "ms": "Tempat lepak peminat BTS selama seminggu di Sentosa, sempena konsert di stadium."
-      },
-      "highlight": false,
-      "venue": "Resorts World Sentosa"
-    },
-    {
       "id": "mercury-festival",
       "cat": "popup",
       "name": "Mercury Festival: Mistletoe Valley",
@@ -688,33 +633,6 @@
       "venue": "IMBA Theatre"
     },
     {
-      "id": "bts-supertrees",
-      "cat": "different",
-      "name": "BTS THE CITY Supertrees Light & Music Show",
-      "place": {
-        "en": "Supertree Grove, Gardens by the Bay",
-        "zh": "滨海湾花园擎天大树",
-        "ms": "Supertree Grove, Gardens by the Bay"
-      },
-      "lat": 1.2816,
-      "lng": 103.8636,
-      "start": "2026-12-12",
-      "end": "2026-12-22",
-      "time": "9.35pm nightly",
-      "price": {
-        "t": "free"
-      },
-      "url": "https://thenewageparents.com/gardens-by-the-bay-supertrees-bts-experience/",
-      "source": "The New Age Parents",
-      "desc": {
-        "en": "The Supertrees pulse and glow in time with tracks from the Arirang album each night.",
-        "zh": "每晚擎天大树随着 Arirang 专辑的歌曲闪烁变换灯光。",
-        "ms": "Setiap malam Supertree bergemerlapan mengikut lagu-lagu album Arirang."
-      },
-      "highlight": false,
-      "venue": "Supertree Grove"
-    },
-    {
       "id": "studio-ghibli",
       "cat": "different",
       "name": "The Story of Studio Ghibli",
@@ -875,7 +793,7 @@
         "zh": "大型缤纷波普艺术展，展出两百多件作品，从西方名家到东南亚艺术家。",
         "ms": "Pameran seni pop berwarna-warni dengan lebih 200 karya, daripada ikon Barat hingga artis Asia Tenggara."
       },
-      "highlight": true,
+      "highlight": false,
       "venue": "National Gallery Singapore"
     },
     {
@@ -933,6 +851,115 @@
       },
       "highlight": false,
       "venue": "Resorts World Convention Centre"
+    },
+    {
+      "id": "jewel-christmas",
+      "cat": "popup",
+      "name": "Christmas at Jewel: Let It Snow & Starry Christmas",
+      "place": {
+        "en": "Jewel Changi Airport",
+        "zh": "星耀樟宜",
+        "ms": "Jewel Changi Airport"
+      },
+      "lat": 1.3602,
+      "lng": 103.9898,
+      "start": "2026-11-13",
+      "end": "2027-01-03",
+      "time": "Snow shows 8.05pm & 9.05pm (Fri–Sun also 10.05pm)",
+      "price": {
+        "t": "free"
+      },
+      "url": "https://littlebigreddot.com/travel-christmas-at-jewel-changi-2026-uniqlo-tree-snow/",
+      "source": "Little Big Red Dot",
+      "desc": {
+        "en": "A 16m Christmas tree in the Forest Valley with evening snowfall shows, plus a gingerbread-themed display up in Canopy Park.",
+        "zh": "森林谷里矗立16米高圣诞树，每晚有人造雪表演，星空花园还有姜饼主题布置。",
+        "ms": "Pokok Krismas setinggi 16m di Forest Valley dengan pertunjukan salji pada waktu malam, serta hiasan bertema roti halia di Canopy Park."
+      },
+      "highlight": true,
+      "venue": "Jewel Changi Airport"
+    },
+    {
+      "id": "bts-sentosa",
+      "cat": "different",
+      "name": "BTS THE CITY ARIRANG on Sentosa",
+      "place": {
+        "en": "Palawan Beach, Sentosa",
+        "zh": "圣淘沙巴拉湾海滩",
+        "ms": "Pantai Palawan, Sentosa"
+      },
+      "lat": 1.2493,
+      "lng": 103.8226,
+      "start": "2026-12-04",
+      "end": "2026-12-31",
+      "time": "Daily",
+      "price": {
+        "t": "free"
+      },
+      "url": "https://thehoneycombers.com/singapore/bts-arirang-tour-attractions-singapore/",
+      "source": "Honeycombers",
+      "desc": {
+        "en": "The BTS takeover lingers on Sentosa with a giant beach inflatable, a hammock installation at Sensoryscape and themed cable cars.",
+        "zh": "BTS主题活动延续至圣淘沙：海滩巨型充气装置、Sensoryscape吊床装置和主题缆车。",
+        "ms": "Suasana BTS masih terasa di Sentosa dengan belon gergasi di pantai, pemasangan buaian di Sensoryscape dan kereta kabel bertema."
+      },
+      "highlight": false,
+      "venue": "Palawan Beach"
+    },
+    {
+      "id": "do-dayoff",
+      "cat": "concert",
+      "name": "Doh Kyung Soo (D.O.) – DAY OFF",
+      "place": {
+        "en": "Singapore Indoor Stadium",
+        "zh": "新加坡室内体育馆",
+        "ms": "Stadium Tertutup Singapura"
+      },
+      "lat": 1.3007,
+      "lng": 103.8743,
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "time": "7pm",
+      "price": {
+        "t": "from",
+        "v": 238
+      },
+      "url": "https://ticketmaster.sg/activity/detail/27sg_dohkyungsoo",
+      "source": "Bandwagon",
+      "desc": {
+        "en": "EXO's D.O. brings his laid-back DAY OFF solo tour to Kallang for one night.",
+        "zh": "EXO成员都敬秀带着轻松的DAY OFF个人巡演来到加冷，仅此一晚。",
+        "ms": "D.O. dari EXO membawa jelajah solo DAY OFF yang santai ke Kallang untuk satu malam."
+      },
+      "highlight": false,
+      "venue": "Singapore Indoor Stadium"
+    },
+    {
+      "id": "sienna-spiro",
+      "cat": "concert",
+      "name": "Sienna Spiro – My House Tour",
+      "place": {
+        "en": "Capitol Theatre",
+        "zh": "首都戏院",
+        "ms": "Capitol Theatre"
+      },
+      "lat": 1.2932,
+      "lng": 103.8512,
+      "start": "2027-01-11",
+      "end": "2027-01-11",
+      "time": "8pm",
+      "price": {
+        "t": "soldout"
+      },
+      "url": "https://ticketmaster.sg/activity/detail/27sg_siennaspiro",
+      "source": "Harper's Bazaar SG",
+      "desc": {
+        "en": "The rising British singer plays an intimate night at the historic Capitol Theatre.",
+        "zh": "英国新晋歌手在历史悠久的首都戏院献上一场亲密演出。",
+        "ms": "Penyanyi muda British ini membuat persembahan intim di Capitol Theatre yang bersejarah."
+      },
+      "highlight": false,
+      "venue": "Capitol Theatre"
     }
   ]
 }
