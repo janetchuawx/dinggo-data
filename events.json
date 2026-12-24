@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-23T00:10:36+08:00",
+  "updated": "2026-12-25T00:30:00+08:00",
   "events": [
+    {
+      "id": "sembawang-pasar",
+      "cat": "pasar",
+      "name": "Sembawang Way Pasar Malam",
+      "place": {
+        "en": "Open field by Sembawang MRT & Sun Plaza",
+        "zh": "三巴旺地铁站与Sun Plaza旁空地",
+        "ms": "Padang terbuka di sebelah MRT Sembawang & Sun Plaza"
+      },
+      "lat": 1.4483,
+      "lng": 103.8196,
+      "start": "2026-12-12",
+      "end": "2027-01-03",
+      "time": "12pm–10pm",
+      "price": {
+        "t": "free"
+      },
+      "url": "https://makannorth.com/news/sembawang-way-pasar-malam-2026",
+      "source": "Makan North",
+      "desc": {
+        "en": "A classic heartland night market of street snacks and games stalls, a short walk from Sembawang MRT.",
+        "zh": "传统邻里夜市，有街头小吃和游戏摊位，离三巴旺地铁站仅几步之遥。",
+        "ms": "Pasar malam kejiranan klasik dengan snek jalanan dan gerai permainan, dekat dengan MRT Sembawang."
+      },
+      "highlight": true,
+      "venue": "Sun Plaza Sembawang"
+    },
     {
       "id": "woodlands-health-bazaar",
       "cat": "pasar",
@@ -25,7 +52,7 @@
         "zh": "连续三轮的午间市集，有小吃、手工艺品和饰品。",
         "ms": "Bazar tengah hari dengan makanan ringan, barangan buatan tangan dan aksesori dalam tiga pusingan."
       },
-      "highlight": true,
+      "highlight": false,
       "venue": "Woodlands Health"
     },
     {
@@ -191,7 +218,7 @@
         "zh": "韩国男团 HIGHLIGHT 领衔跨年演唱会，同台还有 MIMIFLY、Yung Raja 等。",
         "ms": "Kumpulan K-pop HIGHLIGHT mengetuai konsert malam Tahun Baharu bersama MIMIFLY, Yung Raja dan lain-lain."
       },
-      "highlight": false,
+      "highlight": true,
       "venue": "Singapore Sports Hub"
     },
     {
@@ -250,6 +277,34 @@
       "venue": "Resorts World Ballroom"
     },
     {
+      "id": "eric-moo",
+      "cat": "concert",
+      "name": "Eric Moo: Our Journey Through 40 Years",
+      "place": {
+        "en": "Resorts World Convention Centre",
+        "zh": "圣淘沙名胜世界会议中心",
+        "ms": "Pusat Konvensyen Resorts World"
+      },
+      "lat": 1.257,
+      "lng": 103.8205,
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "time": "8pm",
+      "price": {
+        "t": "from",
+        "v": 88
+      },
+      "url": "https://bookmyshow.sg/en/events/wu-qi-xian-yi-qi-zou-guo-40-de-ri-zi-yan-chang-hui-eric-moo-our-journey-through-40-years-concert/ERICSG26",
+      "source": "BookMyShow / AsiaOne",
+      "desc": {
+        "en": "The Mandopop veteran marks four decades on stage with a night of his best-loved ballads.",
+        "zh": "华语乐坛常青树巫启贤以一晚经典情歌纪念出道四十年。",
+        "ms": "Penyanyi Mandopop veteran meraikan empat dekad di pentas dengan balada paling digemari."
+      },
+      "highlight": false,
+      "venue": "Resorts World Convention Centre"
+    },
+    {
       "id": "jaychou",
       "cat": "concert",
       "name": "Jay Chou “Carnival II” World Tour",
@@ -278,31 +333,114 @@
       "venue": "National Stadium Singapore"
     },
     {
-      "id": "supermario",
-      "cat": "popup",
-      "name": "Super Mario Holiday Power-Up",
+      "id": "do-dayoff",
+      "cat": "concert",
+      "name": "Doh Kyung Soo (D.O.) – DAY OFF",
       "place": {
-        "en": "VivoCity",
-        "zh": "怡丰城",
-        "ms": "VivoCity"
+        "en": "Singapore Indoor Stadium",
+        "zh": "新加坡室内体育馆",
+        "ms": "Stadium Tertutup Singapura"
       },
-      "lat": 1.2644,
-      "lng": 103.8222,
-      "start": "2026-11-13",
-      "end": "2026-12-27",
-      "time": "10am–10pm · snowfall Tue–Sun 7.30pm & 8.30pm",
+      "lat": 1.3007,
+      "lng": 103.8743,
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "time": "7pm",
       "price": {
-        "t": "free"
+        "t": "from",
+        "v": 238
       },
-      "url": "https://www.vivocity.com.sg/happenings/super-mario-holiday-power-up/",
-      "source": "Little Big Red Dot",
+      "url": "https://ticketmaster.sg/activity/detail/27sg_dohkyungsoo",
+      "source": "Bandwagon",
       "desc": {
-        "en": "Mario-themed Christmas installations, a Nintendo pop-up shop and evening snowfall at the waterfront mall.",
-        "zh": "海滨商场里有马里奥主题圣诞装置、任天堂快闪店和夜间人造雪。",
-        "ms": "Pameran Krismas bertema Mario, kedai pop-up Nintendo dan salji buatan waktu malam di pusat beli-belah tepi laut."
+        "en": "EXO's D.O. brings his laid-back DAY OFF solo tour to Kallang for one night.",
+        "zh": "EXO成员都敬秀带着轻松的DAY OFF个人巡演来到加冷，仅此一晚。",
+        "ms": "D.O. dari EXO membawa jelajah solo DAY OFF yang santai ke Kallang untuk satu malam."
       },
       "highlight": false,
-      "venue": "VivoCity"
+      "venue": "Singapore Indoor Stadium"
+    },
+    {
+      "id": "sienna-spiro",
+      "cat": "concert",
+      "name": "Sienna Spiro – My House Tour",
+      "place": {
+        "en": "Capitol Theatre",
+        "zh": "首都戏院",
+        "ms": "Capitol Theatre"
+      },
+      "lat": 1.2932,
+      "lng": 103.8512,
+      "start": "2027-01-11",
+      "end": "2027-01-11",
+      "time": "8pm",
+      "price": {
+        "t": "soldout"
+      },
+      "url": "https://ticketmaster.sg/activity/detail/27sg_siennaspiro",
+      "source": "Harper's Bazaar SG",
+      "desc": {
+        "en": "The rising British singer plays an intimate night at the historic Capitol Theatre.",
+        "zh": "英国新晋歌手在历史悠久的首都戏院献上一场亲密演出。",
+        "ms": "Penyanyi muda British ini membuat persembahan intim di Capitol Theatre yang bersejarah."
+      },
+      "highlight": false,
+      "venue": "Capitol Theatre"
+    },
+    {
+      "id": "sso-haochen-zhang",
+      "cat": "concert",
+      "name": "Haochen Zhang & Hannu Lintu: Prokofiev Piano Concerto 2",
+      "place": {
+        "en": "Esplanade Concert Hall",
+        "zh": "滨海艺术中心音乐厅",
+        "ms": "Dewan Konsert Esplanade"
+      },
+      "lat": 1.2898,
+      "lng": 103.8555,
+      "start": "2027-01-15",
+      "end": "2027-01-15",
+      "time": "7.30pm",
+      "price": {
+        "t": "see"
+      },
+      "url": "https://www.esplanade.com/whats-on/2027/haochen-zhang-and-hannu-lintu-prokofiev-piano-concerto-2",
+      "source": "Esplanade",
+      "desc": {
+        "en": "Pianist Haochen Zhang takes on Prokofiev's fiery second concerto with conductor Hannu Lintu.",
+        "zh": "钢琴家张昊辰与指挥汉努·林图合作，演绎普罗科菲耶夫激情澎湃的第二钢琴协奏曲。",
+        "ms": "Pemain piano Haochen Zhang mempersembahkan konserto kedua Prokofiev yang bertenaga bersama konduktor Hannu Lintu."
+      },
+      "highlight": false,
+      "venue": "Esplanade Concert Hall"
+    },
+    {
+      "id": "westlife-2027",
+      "cat": "concert",
+      "name": "Westlife: 25th Anniversary World Tour",
+      "place": {
+        "en": "Singapore Indoor Stadium",
+        "zh": "新加坡室内体育馆",
+        "ms": "Stadium Tertutup Singapura"
+      },
+      "lat": 1.3005,
+      "lng": 103.8743,
+      "start": "2027-01-16",
+      "end": "2027-01-18",
+      "time": "8pm",
+      "price": {
+        "t": "from",
+        "v": 138
+      },
+      "url": "https://littlebigreddot.com/westlife-singapore-concert-2027/",
+      "source": "Little Big Red Dot",
+      "desc": {
+        "en": "The Irish pop group plays three nights of their big ballads to mark 25 years together.",
+        "zh": "爱尔兰流行组合连唱三晚经典情歌，庆祝组合成立25周年。",
+        "ms": "Kumpulan pop Ireland ini menyanyikan lagu-lagu balada popular mereka selama tiga malam sempena 25 tahun bersama."
+      },
+      "highlight": false,
+      "venue": "Singapore Indoor Stadium"
     },
     {
       "id": "xmasvillage",
@@ -332,31 +470,31 @@
       "venue": "Ngee Ann City"
     },
     {
-      "id": "ralph-lauren-holiday",
+      "id": "jewel-christmas",
       "cat": "popup",
-      "name": "Ralph Lauren Holiday Experience",
+      "name": "Christmas at Jewel: Let It Snow & Starry Christmas",
       "place": {
-        "en": "Event Plaza, Marina Bay Sands",
-        "zh": "滨海湾金沙活动广场",
-        "ms": "Event Plaza, Marina Bay Sands"
+        "en": "Jewel Changi Airport",
+        "zh": "星耀樟宜",
+        "ms": "Jewel Changi Airport"
       },
-      "lat": 1.2834,
-      "lng": 103.8591,
-      "start": "2026-11-17",
-      "end": "2026-12-26",
-      "time": "10am–10pm",
+      "lat": 1.3602,
+      "lng": 103.9898,
+      "start": "2026-11-13",
+      "end": "2027-01-03",
+      "time": "Snow shows 8.05pm & 9.05pm (Fri–Sun also 10.05pm)",
       "price": {
         "t": "free"
       },
-      "url": "https://www.ralphlaurenholiday.sg/",
-      "source": "Ralph Lauren",
+      "url": "https://littlebigreddot.com/travel-christmas-at-jewel-changi-2026-uniqlo-tree-snow/",
+      "source": "Little Big Red Dot",
       "desc": {
-        "en": "A wintry Polo Bear pop-up by the bay with a small ice rink and wreath-making – book a free slot first.",
-        "zh": "海湾旁的冬日 Polo 熊快闪店，有小型溜冰场和花圈制作，需先免费预约。",
-        "ms": "Pop-up musim sejuk Polo Bear di tepi teluk dengan gelanggang ais kecil dan bengkel kalungan – tempah slot percuma dahulu."
+        "en": "A 16m Christmas tree in the Forest Valley with evening snowfall shows, plus a gingerbread-themed display up in Canopy Park.",
+        "zh": "森林谷里矗立16米高圣诞树，每晚有人造雪表演，星空花园还有姜饼主题布置。",
+        "ms": "Pokok Krismas setinggi 16m di Forest Valley dengan pertunjukan salji pada waktu malam, serta hiasan bertema roti halia di Canopy Park."
       },
-      "highlight": false,
-      "venue": "Marina Bay Sands Event Plaza"
+      "highlight": true,
+      "venue": "Jewel Changi Airport"
     },
     {
       "id": "wonderland",
@@ -466,6 +604,34 @@
       },
       "highlight": false,
       "venue": "Suntec Singapore Convention & Exhibition Centre"
+    },
+    {
+      "id": "hp-visions-of-magic",
+      "cat": "different",
+      "name": "Harry Potter: Visions of Magic",
+      "place": {
+        "en": "WEAVE, Resorts World Sentosa",
+        "zh": "圣淘沙名胜世界 WEAVE",
+        "ms": "WEAVE, Resorts World Sentosa"
+      },
+      "lat": 1.2563,
+      "lng": 103.821,
+      "start": "2026-11-01",
+      "end": "2027-02-28",
+      "time": "11am–10pm (last entry 8pm)",
+      "price": {
+        "t": "from",
+        "v": 48
+      },
+      "url": "https://www.rwsentosa.com/en/events/harry-potter-visions-of-magic",
+      "source": "Resorts World Sentosa",
+      "desc": {
+        "en": "Walk through glowing, interactive rooms inspired by the wizarding world in about an hour.",
+        "zh": "约一小时漫步于以魔法世界为灵感的互动灯光展厅。",
+        "ms": "Jelajahi bilik interaktif bercahaya yang diilhamkan dunia sihir dalam kira-kira sejam."
+      },
+      "highlight": false,
+      "venue": "Resorts World Sentosa"
     },
     {
       "id": "pokexciting",
@@ -633,6 +799,34 @@
       "venue": "IMBA Theatre"
     },
     {
+      "id": "pop-after-pop",
+      "cat": "different",
+      "name": "Pop after Pop: Art around Us",
+      "place": {
+        "en": "National Gallery Singapore",
+        "zh": "新加坡国家美术馆",
+        "ms": "Galeri Nasional Singapura"
+      },
+      "lat": 1.2903,
+      "lng": 103.8515,
+      "start": "2026-12-11",
+      "end": "2027-04-04",
+      "time": "10am–7pm",
+      "price": {
+        "t": "from",
+        "v": 15
+      },
+      "url": "https://www.nationalgallery.sg/sg/en/exhibitions/Pop-after-Pop-Art-around-Us.html",
+      "source": "National Gallery Singapore",
+      "desc": {
+        "en": "A huge, colourful pop art show of 200-plus works, from Western icons to Southeast Asian artists.",
+        "zh": "大型缤纷波普艺术展，展出两百多件作品，从西方名家到东南亚艺术家。",
+        "ms": "Pameran seni pop berwarna-warni dengan lebih 200 karya, daripada ikon Barat hingga artis Asia Tenggara."
+      },
+      "highlight": false,
+      "venue": "National Gallery Singapore"
+    },
+    {
       "id": "studio-ghibli",
       "cat": "different",
       "name": "The Story of Studio Ghibli",
@@ -715,251 +909,59 @@
       "venue": "The Promontory @ Marina Bay"
     },
     {
-      "id": "capitol-xmas-market",
-      "cat": "popup",
-      "name": "Capitol Singapore Christmas Market",
+      "id": "motorshow-2027",
+      "cat": "different",
+      "name": "Singapore Motorshow 2027",
       "place": {
-        "en": "Capitol Singapore outdoor plaza",
-        "zh": "首都大厦户外广场",
-        "ms": "Plaza luar Capitol Singapore"
+        "en": "Suntec Singapore Convention & Exhibition Centre",
+        "zh": "新达新加坡国际会议与展览中心",
+        "ms": "Pusat Konvensyen & Pameran Suntec Singapura"
       },
-      "lat": 1.2931,
-      "lng": 103.8513,
-      "start": "2026-11-27",
-      "end": "2026-12-27",
-      "time": "12pm–9pm",
+      "lat": 1.2936,
+      "lng": 103.8573,
+      "start": "2027-01-07",
+      "end": "2027-01-10",
+      "time": "From 5pm on 7 Jan, daily after",
       "price": {
-        "t": "free"
+        "t": "from",
+        "v": 10
       },
-      "url": "https://thehoneycombers.com/singapore/capitol-singapore-chijmes-christmas-2026/",
-      "source": "Honeycombers",
+      "url": "https://www.suntecsingapore.com/visit-events/singapore-motorshow-2027",
+      "source": "Suntec Singapore / Little Big Red Dot",
       "desc": {
-        "en": "An open-air festive market by City Hall with handmade accessories, apparel and local crafts for last-minute gifts.",
-        "zh": "市政厅旁的露天圣诞市集，售卖手工饰品、服装和本地工艺品，适合临时买礼物。",
-        "ms": "Pasar perayaan terbuka berhampiran City Hall dengan aksesori buatan tangan, pakaian dan kraf tempatan untuk hadiah saat akhir."
+        "en": "The 20th edition of Singapore's big car show, with dozens of brands and new models across four levels of Suntec.",
+        "zh": "第20届新加坡汽车展，数十个品牌和新车型遍布新达中心四个楼层。",
+        "ms": "Edisi ke-20 pameran kereta terbesar Singapura, dengan berpuluh jenama dan model baharu di empat aras Suntec."
       },
       "highlight": false,
-      "venue": "Capitol Singapore"
+      "venue": "Suntec Singapore Convention & Exhibition Centre"
     },
     {
-      "id": "xmas-eve-party",
+      "id": "light-to-night-2027",
       "cat": "different",
-      "name": "Great Christmas Eve Street Party",
+      "name": "Light to Night Singapore 2027: Pop. Power. Play.",
       "place": {
-        "en": "Orchard Road (ION Orchard to Ngee Ann City)",
-        "zh": "乌节路（ION Orchard至义安城）",
-        "ms": "Orchard Road (ION Orchard ke Ngee Ann City)"
-      },
-      "lat": 1.3036,
-      "lng": 103.833,
-      "start": "2026-12-24",
-      "end": "2026-12-24",
-      "time": "8pm–12:15am",
-      "price": {
-        "t": "free"
-      },
-      "url": "https://christmas.orchardroad.org/event-highlights/",
-      "source": "Christmas on a Great Street",
-      "desc": {
-        "en": "Orchard Road closes to cars for a night of live music, DJs, street dance and food trucks, ending with a midnight countdown.",
-        "zh": "乌节路封路一晚，有现场音乐、DJ、街舞和美食车，午夜一起倒数迎圣诞。",
-        "ms": "Orchard Road ditutup kepada kereta untuk malam muzik langsung, DJ, tarian jalanan dan trak makanan, diakhiri kiraan detik tengah malam."
-      },
-      "highlight": true,
-      "venue": "ION Orchard"
-    },
-    {
-      "id": "pop-after-pop",
-      "cat": "different",
-      "name": "Pop after Pop: Art around Us",
-      "place": {
-        "en": "National Gallery Singapore",
-        "zh": "新加坡国家美术馆",
-        "ms": "Galeri Nasional Singapura"
+        "en": "National Gallery Singapore & Civic District",
+        "zh": "新加坡国家美术馆与市政区",
+        "ms": "Galeri Nasional Singapura & Daerah Sivik"
       },
       "lat": 1.2903,
       "lng": 103.8515,
-      "start": "2026-12-11",
-      "end": "2027-04-04",
-      "time": "10am–7pm",
+      "start": "2027-01-15",
+      "end": "2027-01-31",
+      "time": "Mon–Thu 10am–7pm · Fri–Sun till late",
       "price": {
-        "t": "from",
-        "v": 15
+        "t": "free"
       },
-      "url": "https://www.nationalgallery.sg/sg/en/exhibitions/Pop-after-Pop-Art-around-Us.html",
-      "source": "National Gallery Singapore",
+      "url": "https://littlebigreddot.com/light-to-night-singapore-2027-pop-power-play-national-gallery-2/",
+      "source": "Little Big Red Dot",
       "desc": {
-        "en": "A huge, colourful pop art show of 200-plus works, from Western icons to Southeast Asian artists.",
-        "zh": "大型缤纷波普艺术展，展出两百多件作品，从西方名家到东南亚艺术家。",
-        "ms": "Pameran seni pop berwarna-warni dengan lebih 200 karya, daripada ikon Barat hingga artis Asia Tenggara."
+        "en": "The Civic District lights up with pop-art installations, building projections and night-time performances.",
+        "zh": "市政区以波普艺术装置、建筑投影和夜间表演点亮夜空。",
+        "ms": "Daerah Sivik bercahaya dengan instalasi seni pop, tayangan pada bangunan dan persembahan malam."
       },
       "highlight": false,
       "venue": "National Gallery Singapore"
-    },
-    {
-      "id": "hp-visions-of-magic",
-      "cat": "different",
-      "name": "Harry Potter: Visions of Magic",
-      "place": {
-        "en": "WEAVE, Resorts World Sentosa",
-        "zh": "圣淘沙名胜世界 WEAVE",
-        "ms": "WEAVE, Resorts World Sentosa"
-      },
-      "lat": 1.2563,
-      "lng": 103.821,
-      "start": "2026-11-01",
-      "end": "2027-02-28",
-      "time": "11am–10pm (last entry 8pm)",
-      "price": {
-        "t": "from",
-        "v": 48
-      },
-      "url": "https://www.rwsentosa.com/en/events/harry-potter-visions-of-magic",
-      "source": "Resorts World Sentosa",
-      "desc": {
-        "en": "Walk through glowing, interactive rooms inspired by the wizarding world in about an hour.",
-        "zh": "约一小时漫步于以魔法世界为灵感的互动灯光展厅。",
-        "ms": "Jelajahi bilik interaktif bercahaya yang diilhamkan dunia sihir dalam kira-kira sejam."
-      },
-      "highlight": false,
-      "venue": "Resorts World Sentosa"
-    },
-    {
-      "id": "eric-moo",
-      "cat": "concert",
-      "name": "Eric Moo: Our Journey Through 40 Years",
-      "place": {
-        "en": "Resorts World Convention Centre",
-        "zh": "圣淘沙名胜世界会议中心",
-        "ms": "Pusat Konvensyen Resorts World"
-      },
-      "lat": 1.257,
-      "lng": 103.8205,
-      "start": "2027-01-03",
-      "end": "2027-01-03",
-      "time": "8pm",
-      "price": {
-        "t": "from",
-        "v": 88
-      },
-      "url": "https://bookmyshow.sg/en/events/wu-qi-xian-yi-qi-zou-guo-40-de-ri-zi-yan-chang-hui-eric-moo-our-journey-through-40-years-concert/ERICSG26",
-      "source": "BookMyShow / AsiaOne",
-      "desc": {
-        "en": "The Mandopop veteran marks four decades on stage with a night of his best-loved ballads.",
-        "zh": "华语乐坛常青树巫启贤以一晚经典情歌纪念出道四十年。",
-        "ms": "Penyanyi Mandopop veteran meraikan empat dekad di pentas dengan balada paling digemari."
-      },
-      "highlight": false,
-      "venue": "Resorts World Convention Centre"
-    },
-    {
-      "id": "jewel-christmas",
-      "cat": "popup",
-      "name": "Christmas at Jewel: Let It Snow & Starry Christmas",
-      "place": {
-        "en": "Jewel Changi Airport",
-        "zh": "星耀樟宜",
-        "ms": "Jewel Changi Airport"
-      },
-      "lat": 1.3602,
-      "lng": 103.9898,
-      "start": "2026-11-13",
-      "end": "2027-01-03",
-      "time": "Snow shows 8.05pm & 9.05pm (Fri–Sun also 10.05pm)",
-      "price": {
-        "t": "free"
-      },
-      "url": "https://littlebigreddot.com/travel-christmas-at-jewel-changi-2026-uniqlo-tree-snow/",
-      "source": "Little Big Red Dot",
-      "desc": {
-        "en": "A 16m Christmas tree in the Forest Valley with evening snowfall shows, plus a gingerbread-themed display up in Canopy Park.",
-        "zh": "森林谷里矗立16米高圣诞树，每晚有人造雪表演，星空花园还有姜饼主题布置。",
-        "ms": "Pokok Krismas setinggi 16m di Forest Valley dengan pertunjukan salji pada waktu malam, serta hiasan bertema roti halia di Canopy Park."
-      },
-      "highlight": true,
-      "venue": "Jewel Changi Airport"
-    },
-    {
-      "id": "bts-sentosa",
-      "cat": "different",
-      "name": "BTS THE CITY ARIRANG on Sentosa",
-      "place": {
-        "en": "Palawan Beach, Sentosa",
-        "zh": "圣淘沙巴拉湾海滩",
-        "ms": "Pantai Palawan, Sentosa"
-      },
-      "lat": 1.2493,
-      "lng": 103.8226,
-      "start": "2026-12-04",
-      "end": "2026-12-31",
-      "time": "Daily",
-      "price": {
-        "t": "free"
-      },
-      "url": "https://thehoneycombers.com/singapore/bts-arirang-tour-attractions-singapore/",
-      "source": "Honeycombers",
-      "desc": {
-        "en": "The BTS takeover lingers on Sentosa with a giant beach inflatable, a hammock installation at Sensoryscape and themed cable cars.",
-        "zh": "BTS主题活动延续至圣淘沙：海滩巨型充气装置、Sensoryscape吊床装置和主题缆车。",
-        "ms": "Suasana BTS masih terasa di Sentosa dengan belon gergasi di pantai, pemasangan buaian di Sensoryscape dan kereta kabel bertema."
-      },
-      "highlight": false,
-      "venue": "Palawan Beach"
-    },
-    {
-      "id": "do-dayoff",
-      "cat": "concert",
-      "name": "Doh Kyung Soo (D.O.) – DAY OFF",
-      "place": {
-        "en": "Singapore Indoor Stadium",
-        "zh": "新加坡室内体育馆",
-        "ms": "Stadium Tertutup Singapura"
-      },
-      "lat": 1.3007,
-      "lng": 103.8743,
-      "start": "2027-01-09",
-      "end": "2027-01-09",
-      "time": "7pm",
-      "price": {
-        "t": "from",
-        "v": 238
-      },
-      "url": "https://ticketmaster.sg/activity/detail/27sg_dohkyungsoo",
-      "source": "Bandwagon",
-      "desc": {
-        "en": "EXO's D.O. brings his laid-back DAY OFF solo tour to Kallang for one night.",
-        "zh": "EXO成员都敬秀带着轻松的DAY OFF个人巡演来到加冷，仅此一晚。",
-        "ms": "D.O. dari EXO membawa jelajah solo DAY OFF yang santai ke Kallang untuk satu malam."
-      },
-      "highlight": false,
-      "venue": "Singapore Indoor Stadium"
-    },
-    {
-      "id": "sienna-spiro",
-      "cat": "concert",
-      "name": "Sienna Spiro – My House Tour",
-      "place": {
-        "en": "Capitol Theatre",
-        "zh": "首都戏院",
-        "ms": "Capitol Theatre"
-      },
-      "lat": 1.2932,
-      "lng": 103.8512,
-      "start": "2027-01-11",
-      "end": "2027-01-11",
-      "time": "8pm",
-      "price": {
-        "t": "soldout"
-      },
-      "url": "https://ticketmaster.sg/activity/detail/27sg_siennaspiro",
-      "source": "Harper's Bazaar SG",
-      "desc": {
-        "en": "The rising British singer plays an intimate night at the historic Capitol Theatre.",
-        "zh": "英国新晋歌手在历史悠久的首都戏院献上一场亲密演出。",
-        "ms": "Penyanyi muda British ini membuat persembahan intim di Capitol Theatre yang bersejarah."
-      },
-      "highlight": false,
-      "venue": "Capitol Theatre"
     }
   ]
 }
