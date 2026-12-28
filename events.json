@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:09:15+08:00",
+ "updated": "2026-12-29T00:11:48+08:00",
  "events": [
   {
    "id": "sembawang-pasar",
@@ -39,48 +39,48 @@
    },
    "lat": 1.4245,
    "lng": 103.7945,
-   "start": "2026-12-16",
-   "end": "2027-01-01",
-   "time": "11am–3pm (Wed–Fri, 16–18, 23–25 & 30 Dec–1 Jan)",
+   "start": "2026-12-30",
+   "end": "2027-01-22",
+   "time": "11am–3pm (Wed–Fri: 30 Dec–1 Jan, 6–8, 13–15 & 20–22 Jan)",
    "price": {
     "t": "free"
    },
    "url": "https://www.landnpop.com/calendar/t-cartel-woodlands-health",
    "source": "landnpop",
    "desc": {
-    "en": "A midday bazaar of snacks, handmade goods and accessories over three mid-week runs.",
-    "zh": "连续三轮的午间市集，有小吃、手工艺品和饰品。",
-    "ms": "Bazar tengah hari dengan makanan ringan, barangan buatan tangan dan aksesori dalam tiga pusingan."
+    "en": "A weekday lunchtime bazaar of snacks, handmade goods and accessories, returning every Wednesday to Friday.",
+    "zh": "每逢周三至周五的午间市集，有小吃、手工艺品和饰品。",
+    "ms": "Bazar waktu makan tengah hari setiap Rabu hingga Jumaat dengan makanan ringan, barangan buatan tangan dan aksesori."
    },
    "highlight": false,
    "venue": "Woodlands Health"
   },
   {
-   "id": "vantastic-tampines",
+   "id": "temple-street-cny-fair",
    "cat": "pasar",
-   "name": "Vantastic Flea Market @ Tampines Mart",
+   "name": "Chinatown Temple Street CNY Fair",
    "place": {
-    "en": "Tampines Mart",
-    "zh": "淡滨尼市集",
-    "ms": "Tampines Mart"
+    "en": "Temple Street, Chinatown",
+    "zh": "牛车水庙街",
+    "ms": "Temple Street, Chinatown"
    },
-   "lat": 1.3532,
-   "lng": 103.9606,
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "time": "Daytime–evening",
+   "lat": 1.2826,
+   "lng": 103.8443,
+   "start": "2027-01-15",
+   "end": "2027-02-05",
+   "time": "Daily, hours TBC",
    "price": {
     "t": "free"
    },
-   "url": "https://www.landnpop.com/calendar/vantastic-markets",
+   "url": "https://www.landnpop.com/calendar/temple-street-cny-fair",
    "source": "landnpop",
    "desc": {
-    "en": "A post-Christmas weekend flea market in the Tampines neighbourhood centre.",
-    "zh": "圣诞节后周末在淡滨尼邻里中心举行的跳蚤市场。",
-    "ms": "Pasar lambak hujung minggu selepas Krismas di pusat kejiranan Tampines."
+    "en": "Festive stalls fill Chinatown's Temple Street with goodies, decorations and snacks in the run-up to Chinese New Year.",
+    "zh": "农历新年前夕，牛车水庙街摆满年货、装饰品和小吃摊位。",
+    "ms": "Gerai perayaan memenuhi Temple Street di Chinatown dengan juadah, hiasan dan snek menjelang Tahun Baru Cina."
    },
    "highlight": false,
-   "venue": "Tampines Mart"
+   "venue": "Temple Street, Singapore"
   },
   {
    "id": "cometogether",
@@ -106,64 +106,8 @@
     "zh": "每晚在海湾边有本地乐队和合唱团的免费节庆演出，除夕夜压轴登场。",
     "ms": "Persembahan perayaan percuma oleh kumpulan muzik dan koir tempatan setiap malam di tepi teluk, berakhir pada malam Tahun Baharu."
    },
-   "highlight": true,
+   "highlight": false,
    "venue": "Esplanade - Theatres on the Bay"
-  },
-  {
-   "id": "messiah",
-   "cat": "concert",
-   "name": "Bach Collegium Japan: Handel's Messiah",
-   "place": {
-    "en": "Esplanade Concert Hall",
-    "zh": "滨海艺术中心音乐厅",
-    "ms": "Dewan Konsert Esplanade"
-   },
-   "lat": 1.2897,
-   "lng": 103.8555,
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "time": "26 Dec 7.30pm · 27 Dec 4pm",
-   "price": {
-    "t": "from",
-    "v": 88
-   },
-   "url": "https://www.esplanade.com/whats-on/2026/bach-collegium-japan-handels-messiah",
-   "source": "Little Big Red Dot",
-   "desc": {
-    "en": "Japan's acclaimed baroque ensemble performs the full Messiah over the Christmas weekend.",
-    "zh": "日本著名巴洛克乐团在圣诞周末演出完整的《弥赛亚》。",
-    "ms": "Ensembel barok terkenal Jepun mempersembahkan Messiah penuh pada hujung minggu Krismas."
-   },
-   "highlight": false,
-   "venue": "Esplanade Concert Hall"
-  },
-  {
-   "id": "chyichin",
-   "cat": "concert",
-   "name": "Chyi Chin: Belong To Us Live 2026",
-   "place": {
-    "en": "Sands Grand Ballroom, Marina Bay Sands",
-    "zh": "滨海湾金沙大宴会厅",
-    "ms": "Sands Grand Ballroom, Marina Bay Sands"
-   },
-   "lat": 1.2835,
-   "lng": 103.859,
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "time": "8pm",
-   "price": {
-    "t": "from",
-    "v": 98
-   },
-   "url": "https://www.marinabaysands.com/sandsliveseason",
-   "source": "Bandwagon",
-   "desc": {
-    "en": "Taiwanese rock-ballad legend Chyi Chin opens Marina Bay Sands' year-end concert season.",
-    "zh": "台湾摇滚情歌天王齐秦为滨海湾金沙年终演唱会季揭开序幕。",
-    "ms": "Legenda balada rock Taiwan, Chyi Chin, membuka musim konsert hujung tahun Marina Bay Sands."
-   },
-   "highlight": false,
-   "venue": "Marina Bay Sands Expo and Convention Centre"
   },
   {
    "id": "raymondlam",
@@ -329,8 +273,36 @@
     "zh": "华语天王周杰伦新巡演登陆国家体育场，连唱三晚。",
     "ms": "Raja Mandopop Jay Chou membawa jelajah barunya ke Stadium Nasional selama tiga malam."
    },
-   "highlight": false,
+   "highlight": true,
    "venue": "National Stadium Singapore"
+  },
+  {
+   "id": "sso-sibelius",
+   "cat": "concert",
+   "name": "SSO: Sibelius Violin Concerto (Hannu Lintu & Inmo Yang)",
+   "place": {
+    "en": "Esplanade Concert Hall",
+    "zh": "滨海艺术中心音乐厅",
+    "ms": "Dewan Konsert Esplanade"
+   },
+   "lat": 1.2898,
+   "lng": 103.8555,
+   "start": "2027-01-08",
+   "end": "2027-01-09",
+   "time": "7.30pm",
+   "price": {
+    "t": "from",
+    "v": 15
+   },
+   "url": "https://littlebigreddot.com/sso-january-2027-concerts-four-nights-at-esplanade-from-s15-from-8-to-29-january/",
+   "source": "Little Big Red Dot",
+   "desc": {
+    "en": "The Singapore Symphony Orchestra opens its 2027 season with violinist Inmo Yang playing Sibelius under Hannu Lintu.",
+    "zh": "新加坡交响乐团以小提琴家梁仁模演奏西贝柳斯揭开2027乐季，由汉努·林图指挥。",
+    "ms": "Orkestra Simfoni Singapura membuka musim 2027 dengan pemain biola Inmo Yang mempersembahkan Sibelius di bawah Hannu Lintu."
+   },
+   "highlight": false,
+   "venue": "Esplanade Concert Hall"
   },
   {
    "id": "do-dayoff",
@@ -359,33 +331,6 @@
    },
    "highlight": false,
    "venue": "Singapore Indoor Stadium"
-  },
-  {
-   "id": "sienna-spiro",
-   "cat": "concert",
-   "name": "Sienna Spiro – My House Tour",
-   "place": {
-    "en": "Capitol Theatre",
-    "zh": "首都戏院",
-    "ms": "Capitol Theatre"
-   },
-   "lat": 1.2932,
-   "lng": 103.8512,
-   "start": "2027-01-11",
-   "end": "2027-01-11",
-   "time": "8pm",
-   "price": {
-    "t": "soldout"
-   },
-   "url": "https://ticketmaster.sg/activity/detail/27sg_siennaspiro",
-   "source": "Harper's Bazaar SG",
-   "desc": {
-    "en": "The rising British singer plays an intimate night at the historic Capitol Theatre.",
-    "zh": "英国新晋歌手在历史悠久的首都戏院献上一场亲密演出。",
-    "ms": "Penyanyi muda British ini membuat persembahan intim di Capitol Theatre yang bersejarah."
-   },
-   "highlight": false,
-   "venue": "Capitol Theatre"
   },
   {
    "id": "sso-haochen-zhang",
@@ -443,6 +388,33 @@
    "venue": "Singapore Indoor Stadium"
   },
   {
+   "id": "snoopy-library",
+   "cat": "popup",
+   "name": "Snoopy Pop-Up Library",
+   "place": {
+    "en": "Plaza Singapura, Level 3",
+    "zh": "狮城大厦三楼",
+    "ms": "Plaza Singapura, Aras 3"
+   },
+   "lat": 1.3007,
+   "lng": 103.8452,
+   "start": "2026-10-27",
+   "end": "2027-09-19",
+   "time": "10am–10pm",
+   "price": {
+    "t": "free"
+   },
+   "url": "https://www.littledayout.com/snoopy-pop-up-library-peanuts-plaza-singapura/",
+   "source": "Little Day Out / TheSmartLocal",
+   "desc": {
+    "en": "A Peanuts-themed reading corner packed with books, cosy nooks and Snoopy photo spots.",
+    "zh": "以史努比为主题的阅读角，有大量书籍、舒适角落和拍照点。",
+    "ms": "Sudut bacaan bertema Peanuts yang penuh dengan buku, ruang selesa dan tempat bergambar Snoopy."
+   },
+   "highlight": false,
+   "venue": "Plaza Singapura"
+  },
+  {
    "id": "jewel-christmas",
    "cat": "popup",
    "name": "Christmas at Jewel: Let It Snow & Starry Christmas",
@@ -466,7 +438,7 @@
     "zh": "森林谷里矗立16米高圣诞树，每晚有人造雪表演，星空花园还有姜饼主题布置。",
     "ms": "Pokok Krismas setinggi 16m di Forest Valley dengan pertunjukan salji pada waktu malam, serta hiasan bertema roti halia di Canopy Park."
    },
-   "highlight": true,
+   "highlight": false,
    "venue": "Jewel Changi Airport"
   },
   {
@@ -579,28 +551,28 @@
    "venue": "Fort Canning Park"
   },
   {
-   "id": "mercury-festival",
+   "id": "me-you-market",
    "cat": "popup",
-   "name": "Mercury Festival: Mistletoe Valley",
+   "name": "Me-You Market",
    "place": {
-    "en": "Suntec Convention Centre, Hall 404",
-    "zh": "新达会展中心 404 厅",
-    "ms": "Pusat Konvensyen Suntec, Dewan 404"
+    "en": "Suntec Convention Centre, Halls 405–406",
+    "zh": "新达会议中心405–406厅",
+    "ms": "Pusat Konvensyen Suntec, Dewan 405–406"
    },
-   "lat": 1.2935,
-   "lng": 103.8574,
-   "start": "2026-12-25",
-   "end": "2026-12-27",
-   "time": "11:30am–8:30pm",
+   "lat": 1.2936,
+   "lng": 103.8573,
+   "start": "2027-01-15",
+   "end": "2027-01-17",
+   "time": "11am–8pm",
    "price": {
     "t": "see"
    },
-   "url": "https://www.landnpop.com/calendar/mercury-festival",
+   "url": "https://www.landnpop.com/calendar/me-you-market",
    "source": "landnpop",
    "desc": {
-    "en": "A ticketed art, craft and thrift market with food vendors over the Christmas weekend.",
-    "zh": "圣诞周末举办的售票艺术、手作及二手市集，还有美食摊。",
-    "ms": "Pasar seni, kraf dan barangan terpakai bertiket dengan gerai makanan sepanjang hujung minggu Krismas."
+    "en": "A three-day indoor market of independent sellers, crafts and lifestyle finds under one roof.",
+    "zh": "为期三天的室内市集，汇集独立卖家、手作和生活好物。",
+    "ms": "Pasar dalaman tiga hari yang menghimpunkan penjual bebas, kraf dan barangan gaya hidup."
    },
    "highlight": false,
    "venue": "Suntec Singapore Convention & Exhibition Centre"
@@ -825,6 +797,34 @@
    },
    "highlight": false,
    "venue": "IMBA Theatre"
+  },
+  {
+   "id": "sherlock-holmes-nms",
+   "cat": "different",
+   "name": "Sherlock Holmes: The Museum Ritual",
+   "place": {
+    "en": "National Museum of Singapore, Level 2",
+    "zh": "新加坡国家博物馆二楼",
+    "ms": "Muzium Negara Singapura, Aras 2"
+   },
+   "lat": 1.2966,
+   "lng": 103.8485,
+   "start": "2026-12-18",
+   "end": "2027-10-08",
+   "time": "10am–7pm (last start 5.30pm)",
+   "price": {
+    "t": "from",
+    "v": 15
+   },
+   "url": "https://littlebigreddot.com/sherlock-holmes-the-museum-ritual-national-museum-of-singapore/",
+   "source": "Little Big Red Dot / Alvinology",
+   "desc": {
+    "en": "Solve a phone-guided augmented-reality mystery as Sherlock's assistant while roaming the museum's galleries.",
+    "zh": "手持手机化身福尔摩斯助手，在博物馆展厅中破解增强现实谜案。",
+    "ms": "Selesaikan misteri realiti terimbuh berpandukan telefon sebagai pembantu Sherlock sambil menjelajah galeri muzium."
+   },
+   "highlight": true,
+   "venue": "National Museum of Singapore"
   },
   {
    "id": "studio-ghibli",
