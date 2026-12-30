@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:11:48+08:00",
+ "updated": "2026-12-31T00:15:38+08:00",
  "events": [
   {
    "id": "sembawang-pasar",
@@ -388,33 +388,6 @@
    "venue": "Singapore Indoor Stadium"
   },
   {
-   "id": "snoopy-library",
-   "cat": "popup",
-   "name": "Snoopy Pop-Up Library",
-   "place": {
-    "en": "Plaza Singapura, Level 3",
-    "zh": "狮城大厦三楼",
-    "ms": "Plaza Singapura, Aras 3"
-   },
-   "lat": 1.3007,
-   "lng": 103.8452,
-   "start": "2026-10-27",
-   "end": "2027-09-19",
-   "time": "10am–10pm",
-   "price": {
-    "t": "free"
-   },
-   "url": "https://www.littledayout.com/snoopy-pop-up-library-peanuts-plaza-singapura/",
-   "source": "Little Day Out / TheSmartLocal",
-   "desc": {
-    "en": "A Peanuts-themed reading corner packed with books, cosy nooks and Snoopy photo spots.",
-    "zh": "以史努比为主题的阅读角，有大量书籍、舒适角落和拍照点。",
-    "ms": "Sudut bacaan bertema Peanuts yang penuh dengan buku, ruang selesa dan tempat bergambar Snoopy."
-   },
-   "highlight": false,
-   "venue": "Plaza Singapura"
-  },
-  {
    "id": "jewel-christmas",
    "cat": "popup",
    "name": "Christmas at Jewel: Let It Snow & Starry Christmas",
@@ -495,33 +468,6 @@
    },
    "highlight": true,
    "venue": "Gardens by the Bay"
-  },
-  {
-   "id": "harry-potter-jewel",
-   "cat": "popup",
-   "name": "Harry Potter – Mahou Dokoro Pop-up",
-   "place": {
-    "en": "Jewel Changi Airport, #04-230",
-    "zh": "星耀樟宜 #04-230",
-    "ms": "Jewel Changi Airport, #04-230"
-   },
-   "lat": 1.3602,
-   "lng": 103.9897,
-   "start": "2026-12-02",
-   "end": "2027-02-28",
-   "time": "10am–10pm",
-   "price": {
-    "t": "free"
-   },
-   "url": "https://www.jewelchangiairport.com/en/shop/harry-potter---mahou-dokoro.html",
-   "source": "Jewel Changi Airport",
-   "desc": {
-    "en": "Singapore's first Harry Potter Mahou Dokoro shop is packed with wizarding merch, from wands to house scarves.",
-    "zh": "新加坡首家哈利·波特魔法商店快闪店，魔杖、学院围巾等周边应有尽有。",
-    "ms": "Kedai pop-up Harry Potter Mahou Dokoro pertama di Singapura penuh dengan barangan dunia sihir, dari tongkat hingga skarf asrama."
-   },
-   "highlight": false,
-   "venue": "Jewel Changi Airport"
   },
   {
    "id": "worldxmas",
@@ -823,7 +769,7 @@
     "zh": "手持手机化身福尔摩斯助手，在博物馆展厅中破解增强现实谜案。",
     "ms": "Selesaikan misteri realiti terimbuh berpandukan telefon sebagai pembantu Sherlock sambil menjelajah galeri muzium."
    },
-   "highlight": true,
+   "highlight": false,
    "venue": "National Museum of Singapore"
   },
   {
@@ -990,6 +936,88 @@
    },
    "highlight": false,
    "venue": "Sands Expo and Convention Centre"
+  },
+  {
+   "id": "new-year-pawty",
+   "cat": "different",
+   "name": "New Year Pawty at River Wonders",
+   "place": {
+    "en": "River Wonders, Mandai",
+    "zh": "河川生态园，万礼",
+    "ms": "River Wonders, Mandai"
+   },
+   "lat": 1.404,
+   "lng": 103.79,
+   "start": "2027-01-01",
+   "end": "2027-01-10",
+   "time": "9am–6pm (1–3 & 9–10 Jan only)",
+   "price": {
+    "t": "see"
+   },
+   "url": "https://littlebigreddot.com/mandai-new-year-pawty-river-wonders-red-panda-ranger-buddies-quest-january-2027/",
+   "source": "Little Big Red Dot",
+   "desc": {
+    "en": "Ring in the new year with red panda photo spots, a keeper Q&A and a wishes wall, all included with River Wonders admission.",
+    "zh": "在河川生态园与小熊猫一起迎新年：拍照点、饲养员问答和新年愿望墙，门票已包含。",
+    "ms": "Sambut tahun baharu dengan sudut foto panda merah, sesi soal jawab penjaga dan dinding azam, termasuk dalam tiket River Wonders."
+   },
+   "highlight": true,
+   "venue": "River Wonders"
+  },
+  {
+   "id": "spring-blossoms-2027",
+   "cat": "different",
+   "name": "Spring Blossoms",
+   "place": {
+    "en": "Flower Dome, Gardens by the Bay",
+    "zh": "滨海湾花园花穹",
+    "ms": "Flower Dome, Gardens by the Bay"
+   },
+   "lat": 1.2841,
+   "lng": 103.8646,
+   "start": "2027-01-15",
+   "end": "2027-02-28",
+   "time": "9am–9pm (closed 2 Feb)",
+   "price": {
+    "t": "from",
+    "v": 12
+   },
+   "url": "https://www.bykido.com/blogs/events-and-activities/new-in-jan",
+   "source": "bykido",
+   "desc": {
+    "en": "The Flower Dome turns festive for Chinese New Year with plum blossoms, lanterns and seasonal floral displays.",
+    "zh": "花穹换上农历新年装扮，梅花、灯笼与应节花卉争奇斗艳。",
+    "ms": "Flower Dome bertukar meriah untuk Tahun Baru Cina dengan bunga plum, tanglung dan pameran bunga bermusim."
+   },
+   "highlight": false,
+   "venue": "Flower Dome, Gardens by the Bay"
+  },
+  {
+   "id": "pongal-2027",
+   "cat": "different",
+   "name": "Pongal Celebrations in Little India",
+   "place": {
+    "en": "Little India",
+    "zh": "小印度",
+    "ms": "Little India"
+   },
+   "lat": 1.3066,
+   "lng": 103.8492,
+   "start": "2027-01-15",
+   "end": "2027-01-18",
+   "time": "Daily",
+   "price": {
+    "t": "free"
+   },
+   "url": "https://www.bykido.com/blogs/events-and-activities/new-in-jan",
+   "source": "bykido",
+   "desc": {
+    "en": "Little India marks the Tamil harvest festival with colourful decorations, cultural activities and festive food.",
+    "zh": "小印度欢庆淡米尔丰收节，街头装饰缤纷，还有文化活动与节庆美食。",
+    "ms": "Little India meraikan perayaan menuai Tamil dengan hiasan berwarna-warni, aktiviti budaya dan juadah perayaan."
+   },
+   "highlight": false,
+   "venue": "Little India, Singapore"
   }
  ]
 }
