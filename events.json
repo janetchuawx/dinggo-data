@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:15:38+08:00",
+ "updated": "2027-01-01T00:12:00+08:00",
  "events": [
   {
    "id": "sembawang-pasar",
@@ -39,9 +39,9 @@
    },
    "lat": 1.4245,
    "lng": 103.7945,
-   "start": "2026-12-30",
+   "start": "2027-01-01",
    "end": "2027-01-22",
-   "time": "11am–3pm (Wed–Fri: 30 Dec–1 Jan, 6–8, 13–15 & 20–22 Jan)",
+   "time": "11am–3pm (1 Jan, 6–8, 13–15 & 20–22 Jan)",
    "price": {
     "t": "free"
    },
@@ -81,116 +81,6 @@
    },
    "highlight": false,
    "venue": "Temple Street, Singapore"
-  },
-  {
-   "id": "cometogether",
-   "cat": "concert",
-   "name": "Come Together 2026 at Esplanade",
-   "place": {
-    "en": "Esplanade Concourse & Outdoor Theatre",
-    "zh": "滨海艺术中心大厅及户外剧场",
-    "ms": "Concourse & Teater Terbuka Esplanade"
-   },
-   "lat": 1.2897,
-   "lng": 103.8555,
-   "start": "2026-12-07",
-   "end": "2026-12-31",
-   "time": "Nightly sets from 6.45pm",
-   "price": {
-    "t": "free"
-   },
-   "url": "https://littlebigreddot.com/come-together-2026-esplanade-free-concerts-december/",
-   "source": "Little Big Red Dot",
-   "desc": {
-    "en": "Free festive gigs by local bands and choirs every evening by the bay, wrapping up with a New Year's Eve line-up.",
-    "zh": "每晚在海湾边有本地乐队和合唱团的免费节庆演出，除夕夜压轴登场。",
-    "ms": "Persembahan perayaan percuma oleh kumpulan muzik dan koir tempatan setiap malam di tepi teluk, berakhir pada malam Tahun Baharu."
-   },
-   "highlight": false,
-   "venue": "Esplanade - Theatres on the Bay"
-  },
-  {
-   "id": "raymondlam",
-   "cat": "concert",
-   "name": "Raymond Lam: Go With The Flow World Tour",
-   "place": {
-    "en": "Sands Grand Ballroom, Marina Bay Sands",
-    "zh": "滨海湾金沙大宴会厅",
-    "ms": "Sands Grand Ballroom, Marina Bay Sands"
-   },
-   "lat": 1.2835,
-   "lng": 103.859,
-   "start": "2026-12-30",
-   "end": "2026-12-31",
-   "time": "8pm",
-   "price": {
-    "t": "from",
-    "v": 98
-   },
-   "url": "https://www.bandwagon.asia/articles/chyi-chin-raymond-lam-michael-wong-to-headline-marina-bay-sands-year-end-sands-live-season",
-   "source": "Bandwagon",
-   "desc": {
-    "en": "Hong Kong singer-actor Raymond Lam plays two year-end shows, including a New Year's Eve concert.",
-    "zh": "香港歌手兼演员林峯年末连开两场，包括除夕夜演唱会。",
-    "ms": "Penyanyi dan pelakon Hong Kong, Raymond Lam, membuat dua persembahan hujung tahun termasuk konsert malam Tahun Baharu."
-   },
-   "highlight": false,
-   "venue": "Marina Bay Sands Expo and Convention Centre"
-  },
-  {
-   "id": "kallang-countdown",
-   "cat": "concert",
-   "name": "The Kallang Countdown 2027 Concert",
-   "place": {
-    "en": "Stadium Roar, The Kallang",
-    "zh": "加冷体育中心 Stadium Roar",
-    "ms": "Stadium Roar, The Kallang"
-   },
-   "lat": 1.3029,
-   "lng": 103.8752,
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "time": "Evening till midnight",
-   "price": {
-    "t": "from",
-    "v": 28
-   },
-   "url": "https://www.thekallang.com.sg/en/things-to-do/events/the-kallang-countdown-2027-concert.html",
-   "source": "Bandwagon",
-   "desc": {
-    "en": "K-pop group HIGHLIGHT leads a New Year's Eve bill with MIMIFLY, Yung Raja and more.",
-    "zh": "韩国男团 HIGHLIGHT 领衔跨年演唱会，同台还有 MIMIFLY、Yung Raja 等。",
-    "ms": "Kumpulan K-pop HIGHLIGHT mengetuai konsert malam Tahun Baharu bersama MIMIFLY, Yung Raja dan lain-lain."
-   },
-   "highlight": true,
-   "venue": "Singapore Sports Hub"
-  },
-  {
-   "id": "sentosa-countdown",
-   "cat": "concert",
-   "name": "Sentosa NYE Countdown with TAEMIN",
-   "place": {
-    "en": "Siloso Beach, Sentosa",
-    "zh": "圣淘沙西乐索海滩",
-    "ms": "Pantai Siloso, Sentosa"
-   },
-   "lat": 1.2559,
-   "lng": 103.8106,
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "time": "Gates 4pm; fireworks midnight",
-   "price": {
-    "t": "see"
-   },
-   "url": "https://bandwagon.asia/articles/taemin-headlines-free-sentosa-nye-countdown-with-benjamin-kheng-shazza-micappella-whylucas-more",
-   "source": "Bandwagon",
-   "desc": {
-    "en": "K-pop star TAEMIN headlines a beach countdown party with local acts and midnight fireworks.",
-    "zh": "K-pop明星泰民领衔海滩跨年派对，还有本地歌手演出和午夜烟花。",
-    "ms": "Bintang K-pop TAEMIN mengetuai pesta kira detik di pantai bersama artis tempatan dan bunga api tengah malam."
-   },
-   "highlight": false,
-   "venue": "Siloso Beach"
   },
   {
    "id": "cao-yang",
@@ -493,7 +383,7 @@
     "zh": "欧洲风格的圣诞市集，有巨型真圣诞树和现场音乐。",
     "ms": "Pasar Krismas gaya Eropah dengan pokok Krismas sebenar yang besar dan muzik langsung."
    },
-   "highlight": true,
+   "highlight": false,
    "venue": "Fort Canning Park"
   },
   {
@@ -509,7 +399,7 @@
    "lng": 103.8573,
    "start": "2027-01-15",
    "end": "2027-01-17",
-   "time": "11am–8pm",
+   "time": "From 11am (hours vary by listing)",
    "price": {
     "t": "see"
    },
@@ -522,34 +412,6 @@
    },
    "highlight": false,
    "venue": "Suntec Singapore Convention & Exhibition Centre"
-  },
-  {
-   "id": "hp-visions-of-magic",
-   "cat": "different",
-   "name": "Harry Potter: Visions of Magic",
-   "place": {
-    "en": "WEAVE, Resorts World Sentosa",
-    "zh": "圣淘沙名胜世界 WEAVE",
-    "ms": "WEAVE, Resorts World Sentosa"
-   },
-   "lat": 1.2563,
-   "lng": 103.821,
-   "start": "2026-11-01",
-   "end": "2027-02-28",
-   "time": "11am–10pm (last entry 8pm)",
-   "price": {
-    "t": "from",
-    "v": 48
-   },
-   "url": "https://www.rwsentosa.com/en/events/harry-potter-visions-of-magic",
-   "source": "Resorts World Sentosa",
-   "desc": {
-    "en": "Walk through glowing, interactive rooms inspired by the wizarding world in about an hour.",
-    "zh": "约一小时漫步于以魔法世界为灵感的互动灯光展厅。",
-    "ms": "Jelajahi bilik interaktif bercahaya yang diilhamkan dunia sihir dalam kira-kira sejam."
-   },
-   "highlight": false,
-   "venue": "Resorts World Sentosa"
   },
   {
    "id": "pokexciting",
@@ -635,33 +497,6 @@
    "venue": "Flower Dome"
   },
   {
-   "id": "lelong",
-   "cat": "different",
-   "name": "Lelong! Lelong! Pasar Malam Exhibition",
-   "place": {
-    "en": "One Punggol, Level 1 Celebration Square",
-    "zh": "One Punggol 一楼庆典广场",
-    "ms": "One Punggol, Aras 1 Celebration Square"
-   },
-   "lat": 1.4083,
-   "lng": 103.905,
-   "start": "2026-12-04",
-   "end": "2026-12-31",
-   "time": "10am–10pm",
-   "price": {
-    "t": "free"
-   },
-   "url": "https://www.roots.gov.sg/han/neighborhoods/punggol/lelong-lelong-pasar-malam-in-singapore",
-   "source": "Roots.sg (National Heritage Board)",
-   "desc": {
-    "en": "A free walk-through display on how Singapore's night markets began and changed over a century.",
-    "zh": "免费自助展览，讲述新加坡夜市的起源和百年来的变化。",
-    "ms": "Pameran percuma tentang asal-usul pasar malam Singapura dan perubahannya selama seabad."
-   },
-   "highlight": false,
-   "venue": "One Punggol"
-  },
-  {
    "id": "glow",
    "cat": "different",
    "name": "Gardens-A-Glow",
@@ -687,90 +522,6 @@
    },
    "highlight": false,
    "venue": "Singapore Botanic Gardens"
-  },
-  {
-   "id": "pop-after-pop",
-   "cat": "different",
-   "name": "Pop after Pop: Art around Us",
-   "place": {
-    "en": "National Gallery Singapore",
-    "zh": "新加坡国家美术馆",
-    "ms": "Galeri Nasional Singapura"
-   },
-   "lat": 1.2903,
-   "lng": 103.8515,
-   "start": "2026-12-11",
-   "end": "2027-04-04",
-   "time": "10am–7pm",
-   "price": {
-    "t": "from",
-    "v": 15
-   },
-   "url": "https://www.nationalgallery.sg/sg/en/exhibitions/Pop-after-Pop-Art-around-Us.html",
-   "source": "National Gallery Singapore",
-   "desc": {
-    "en": "A huge, colourful pop art show of 200-plus works, from Western icons to Southeast Asian artists.",
-    "zh": "大型缤纷波普艺术展，展出两百多件作品，从西方名家到东南亚艺术家。",
-    "ms": "Pameran seni pop berwarna-warni dengan lebih 200 karya, daripada ikon Barat hingga artis Asia Tenggara."
-   },
-   "highlight": false,
-   "venue": "National Gallery Singapore"
-  },
-  {
-   "id": "prehistoric-planet",
-   "cat": "different",
-   "name": "Prehistoric Planet: Discovering Dinosaurs",
-   "place": {
-    "en": "IMBA Theatre, Gardens by the Bay",
-    "zh": "滨海湾花园 IMBA 剧场",
-    "ms": "Teater IMBA, Gardens by the Bay"
-   },
-   "lat": 1.2838,
-   "lng": 103.864,
-   "start": "2026-12-11",
-   "end": "2027-06-30",
-   "time": "Fri–Sun 10am–8pm",
-   "price": {
-    "t": "from",
-    "v": 20
-   },
-   "url": "https://imbaglobal.com/visit",
-   "source": "Little Big Red Dot",
-   "desc": {
-    "en": "An immersive dinosaur show with giant projections, new by the Gardens' waterfront.",
-    "zh": "全新沉浸式恐龙展，巨型投影带你回到史前时代。",
-    "ms": "Pameran dinosaur imersif dengan unjuran gergasi, baharu di Gardens by the Bay."
-   },
-   "highlight": false,
-   "venue": "IMBA Theatre"
-  },
-  {
-   "id": "sherlock-holmes-nms",
-   "cat": "different",
-   "name": "Sherlock Holmes: The Museum Ritual",
-   "place": {
-    "en": "National Museum of Singapore, Level 2",
-    "zh": "新加坡国家博物馆二楼",
-    "ms": "Muzium Negara Singapura, Aras 2"
-   },
-   "lat": 1.2966,
-   "lng": 103.8485,
-   "start": "2026-12-18",
-   "end": "2027-10-08",
-   "time": "10am–7pm (last start 5.30pm)",
-   "price": {
-    "t": "from",
-    "v": 15
-   },
-   "url": "https://littlebigreddot.com/sherlock-holmes-the-museum-ritual-national-museum-of-singapore/",
-   "source": "Little Big Red Dot / Alvinology",
-   "desc": {
-    "en": "Solve a phone-guided augmented-reality mystery as Sherlock's assistant while roaming the museum's galleries.",
-    "zh": "手持手机化身福尔摩斯助手，在博物馆展厅中破解增强现实谜案。",
-    "ms": "Selesaikan misteri realiti terimbuh berpandukan telefon sebagai pembantu Sherlock sambil menjelajah galeri muzium."
-   },
-   "highlight": false,
-   "venue": "National Museum of Singapore"
   },
   {
    "id": "studio-ghibli",
@@ -799,60 +550,6 @@
    },
    "highlight": true,
    "venue": "Gardens by the Bay"
-  },
-  {
-   "id": "pacx-nights",
-   "cat": "different",
-   "name": "PACX Nights",
-   "place": {
-    "en": "Bayfront Event Space, beside Marina Bay Sands",
-    "zh": "滨海湾金沙旁的Bayfront活动场地",
-    "ms": "Bayfront Event Space, sebelah Marina Bay Sands"
-   },
-   "lat": 1.282,
-   "lng": 103.8617,
-   "start": "2026-12-23",
-   "end": "2026-12-31",
-   "time": "Evenings",
-   "price": {
-    "t": "free"
-   },
-   "url": "https://www.ura.gov.sg/news/media/pr26-82/",
-   "source": "URA",
-   "desc": {
-    "en": "A free Asian pop-culture festival by the bay with food, music, gaming, fandom and style zones.",
-    "zh": "海湾边的免费亚洲流行文化节，设有美食、音乐、游戏、粉丝和潮流区。",
-    "ms": "Pesta budaya pop Asia percuma di tepi teluk dengan zon makanan, muzik, permainan, peminat dan gaya."
-   },
-   "highlight": false,
-   "venue": "Bayfront Event Space"
-  },
-  {
-   "id": "countdown-fireworks",
-   "cat": "different",
-   "name": "Marina Bay Singapore Countdown 2027",
-   "place": {
-    "en": "Marina Bay waterfront",
-    "zh": "滨海湾海滨",
-    "ms": "Pinggir air Marina Bay"
-   },
-   "lat": 1.2853,
-   "lng": 103.858,
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "time": "Fireworks from 10:30pm",
-   "price": {
-    "t": "free"
-   },
-   "url": "https://www.ura.gov.sg/news/media/pr26-82/",
-   "source": "URA",
-   "desc": {
-    "en": "Ring in 2027 with a four-part fireworks show over the bay that starts at 10:30pm and runs past midnight.",
-    "zh": "以四段式烟花秀迎接2027年，晚上10点半开始，一直持续到午夜之后。",
-    "ms": "Sambut 2027 dengan pertunjukan bunga api empat babak di teluk, bermula 10.30 malam hingga lepas tengah malam."
-   },
-   "highlight": true,
-   "venue": "The Promontory @ Marina Bay"
   },
   {
    "id": "motorshow-2027",
@@ -1018,6 +715,252 @@
    },
    "highlight": false,
    "venue": "Little India, Singapore"
+  },
+  {
+   "id": "sienna-spiro",
+   "cat": "concert",
+   "name": "Sienna Spiro: My House Tour",
+   "place": {
+    "en": "Capitol Theatre",
+    "zh": "首都戏院",
+    "ms": "Teater Capitol"
+   },
+   "lat": 1.2934,
+   "lng": 103.8513,
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "time": "8pm",
+   "price": {
+    "t": "from",
+    "v": 128
+   },
+   "url": "https://www.factmagazines.com/singapore/events/sienna-spiro-singapore-concert-2027-capitol-theatre",
+   "source": "FACT Magazine",
+   "desc": {
+    "en": "The rising British singer-songwriter brings her soulful, piano-led ballads to the intimate Capitol Theatre.",
+    "zh": "英国新晋创作歌手带着深情的钢琴抒情曲登上小巧的首都戏院。",
+    "ms": "Penyanyi-penulis lagu British yang sedang meningkat naik membawakan balada piano penuh jiwa di Teater Capitol yang intim."
+   },
+   "highlight": true,
+   "venue": "Capitol Theatre"
+  },
+  {
+   "id": "all-things-new-2027",
+   "cat": "concert",
+   "name": "Esplanade All Things New 2027",
+   "place": {
+    "en": "Esplanade Outdoor Theatre & Concourse",
+    "zh": "滨海艺术中心户外剧场与大堂",
+    "ms": "Teater Luar & Concourse Esplanade"
+   },
+   "lat": 1.2895,
+   "lng": 103.8558,
+   "start": "2027-01-01",
+   "end": "2027-01-24",
+   "time": "Evenings, usually 7.15pm & 8.30pm",
+   "price": {
+    "t": "free"
+   },
+   "url": "https://littlebigreddot.com/ent-esplanade-all-things-new-january-2027/",
+   "source": "Little Big Red Dot",
+   "desc": {
+    "en": "A month of free evening gigs by fresh local acts by the bay, from jazz trios to indie bands.",
+    "zh": "整个一月在海湾边举行免费晚间演出，由本地新秀带来爵士三重奏到独立乐队等音乐。",
+    "ms": "Sebulan persembahan malam percuma oleh bakat tempatan baharu di tepi teluk, daripada trio jaz hingga kumpulan indie."
+   },
+   "highlight": true,
+   "venue": "Esplanade - Theatres on the Bay"
+  },
+  {
+   "id": "evo-singapore-2027",
+   "cat": "different",
+   "name": "Evo Singapore 2027",
+   "place": {
+    "en": "Marina Bay Sands Expo & Convention Centre",
+    "zh": "滨海湾金沙会展中心",
+    "ms": "Pusat Ekspo & Konvensyen Marina Bay Sands"
+   },
+   "lat": 1.2834,
+   "lng": 103.8596,
+   "start": "2027-01-15",
+   "end": "2027-01-17",
+   "time": "See website",
+   "price": {
+    "t": "see"
+   },
+   "url": "https://www.bandwagon.asia/articles/evo-singapore-makes-its-debut-with-street-fighter-6-tekken-8-guilty-gear-more",
+   "source": "Bandwagon",
+   "desc": {
+    "en": "The famous fighting-game tournament makes its Southeast Asian debut, with Street Fighter 6, Tekken 8 and more on the big screen.",
+    "zh": "著名格斗游戏大赛首度登陆东南亚，《街头霸王6》《铁拳8》等对决现场上演。",
+    "ms": "Kejohanan permainan pertarungan terkenal ini membuat penampilan sulung di Asia Tenggara dengan Street Fighter 6, Tekken 8 dan banyak lagi."
+   },
+   "highlight": false,
+   "venue": "Sands Expo and Convention Centre"
+  },
+  {
+   "id": "thaipusam-2027",
+   "cat": "different",
+   "name": "Thaipusam 2027",
+   "place": {
+    "en": "Serangoon Road to Tank Road",
+    "zh": "实龙岗路至坦克路",
+    "ms": "Jalan Serangoon ke Jalan Tank"
+   },
+   "lat": 1.3122,
+   "lng": 103.8566,
+   "start": "2027-01-21",
+   "end": "2027-01-22",
+   "time": "Procession from late 21 Jan through 22 Jan",
+   "price": {
+    "t": "free"
+   },
+   "url": "https://hindutone.com/festivals/thaipusam-2027-singapore/",
+   "source": "Hindutone",
+   "desc": {
+    "en": "Devotees carry ornate kavadis on a 4km walk from Sri Srinivasa Perumal Temple to Sri Thendayuthapani Temple, with drums and chanting along the way.",
+    "zh": "信徒背负华丽的卡瓦第，伴随鼓声与诵经，从斯里尼维沙柏鲁玛兴都庙步行约4公里至登达乌他帕尼兴都庙。",
+    "ms": "Penganut memikul kavadi berhias sejauh 4km dari Kuil Sri Srinivasa Perumal ke Kuil Sri Thendayuthapani diiringi paluan gendang dan nyanyian."
+   },
+   "highlight": false,
+   "venue": "Sri Srinivasa Perumal Temple"
+  },
+  {
+   "id": "fringe-2027",
+   "cat": "different",
+   "name": "Singapore Fringe Festival 2027",
+   "place": {
+    "en": "Esplanade Theatre Studio",
+    "zh": "滨海艺术中心剧场工作室",
+    "ms": "Studio Teater Esplanade"
+   },
+   "lat": 1.2898,
+   "lng": 103.8555,
+   "start": "2027-01-13",
+   "end": "2027-01-24",
+   "time": "Evening shows",
+   "price": {
+    "t": "from",
+    "v": 38
+   },
+   "url": "https://littlebigreddot.com/ent-singapore-fringe-festival-2027-tickets/",
+   "source": "Little Big Red Dot",
+   "desc": {
+    "en": "An edgy line-up of theatre and performance pieces exploring belonging and identity.",
+    "zh": "前卫的戏剧与表演作品阵容，探讨归属感与身份认同。",
+    "ms": "Barisan teater dan persembahan berani yang meneroka rasa kekitaan dan identiti."
+   },
+   "highlight": false,
+   "venue": "Esplanade - Theatres on the Bay"
+  },
+  {
+   "id": "art-sg-2027",
+   "cat": "different",
+   "name": "ART SG 2027",
+   "place": {
+    "en": "Marina Bay Sands Expo & Convention Centre",
+    "zh": "滨海湾金沙会展中心",
+    "ms": "Pusat Ekspo & Konvensyen Marina Bay Sands"
+   },
+   "lat": 1.2834,
+   "lng": 103.8596,
+   "start": "2027-01-22",
+   "end": "2027-01-24",
+   "time": "Fri 12–7pm, Sat 11am–7pm, Sun 11am–6pm",
+   "price": {
+    "t": "from",
+    "v": 34
+   },
+   "url": "https://districtsixtyfive.com/new-things-to-do-in-singapore-this-month-january/",
+   "source": "District Sixtyfive",
+   "desc": {
+    "en": "Southeast Asia's big art fair fills the expo halls with galleries from around the world during Singapore Art Week.",
+    "zh": "东南亚大型艺术博览会在新加坡艺术周期间登场，汇聚世界各地画廊。",
+    "ms": "Pameran seni besar Asia Tenggara memenuhi dewan ekspo dengan galeri dari seluruh dunia sempena Minggu Seni Singapura."
+   },
+   "highlight": false,
+   "venue": "Sands Expo and Convention Centre"
+  },
+  {
+   "id": "singaporama",
+   "cat": "different",
+   "name": "Singaporama by Navin Rawanchaikul",
+   "place": {
+    "en": "National Gallery Singapore, Padang Atrium",
+    "zh": "新加坡国家美术馆巴东中庭",
+    "ms": "Galeri Nasional Singapura, Atrium Padang"
+   },
+   "lat": 1.2903,
+   "lng": 103.8515,
+   "start": "2027-01-09",
+   "end": "2027-03-14",
+   "time": "10am–7pm",
+   "price": {
+    "t": "free"
+   },
+   "url": "https://districtsixtyfive.com/new-things-to-do-in-singapore-this-month-january/",
+   "source": "District Sixtyfive",
+   "desc": {
+    "en": "A Thai artist's huge, colourful painted panorama of Singapore stories, free to see in the gallery atrium.",
+    "zh": "泰国艺术家以巨幅彩色全景画描绘新加坡故事，可在美术馆中庭免费观赏。",
+    "ms": "Panorama lukisan besar dan berwarna-warni tentang kisah Singapura oleh artis Thailand, percuma di atrium galeri."
+   },
+   "highlight": false,
+   "venue": "National Gallery Singapore"
+  },
+  {
+   "id": "makers-market-plq",
+   "cat": "popup",
+   "name": "Paya Lebar Makers' Market",
+   "place": {
+    "en": "PLQ Plaza, Paya Lebar Quarter",
+    "zh": "巴耶利峇广场",
+    "ms": "Plaza PLQ, Paya Lebar Quarter"
+   },
+   "lat": 1.3176,
+   "lng": 103.893,
+   "start": "2027-01-22",
+   "end": "2027-01-24",
+   "time": "11am–9pm",
+   "price": {
+    "t": "free"
+   },
+   "url": "https://alvinology.com/2026/12/28/artbox-singapore-celebrates-10th-anniversary-in-2027-with-homecoming-festival-fleawhere-markets-and-makers-market-return/",
+   "source": "Alvinology",
+   "desc": {
+    "en": "An open-air, pet-friendly weekend market of local makers, snacks and small brands right outside the mall.",
+    "zh": "露天、宠物友好的周末市集，就在商场外，聚集本地手作人、小吃和小品牌。",
+    "ms": "Pasar hujung minggu terbuka dan mesra haiwan peliharaan dengan pembuat tempatan, snek dan jenama kecil di luar pusat beli-belah."
+   },
+   "highlight": false,
+   "venue": "PLQ Mall"
+  },
+  {
+   "id": "esr-cny-market",
+   "cat": "popup",
+   "name": "Chinese New Year Market @ ESR BizPark Chai Chee",
+   "place": {
+    "en": "ESR BizPark @ Chai Chee, Main Atrium",
+    "zh": "ESR BizPark @ 菜市 主中庭",
+    "ms": "ESR BizPark @ Chai Chee, Atrium Utama"
+   },
+   "lat": 1.3236,
+   "lng": 103.9233,
+   "start": "2027-01-15",
+   "end": "2027-02-04",
+   "time": "11.30am–8.30pm",
+   "price": {
+    "t": "free"
+   },
+   "url": "https://www.landnpop.com/calendar/chinese-new-year-market-esr-bizpark",
+   "source": "landnpop",
+   "desc": {
+    "en": "An air-conditioned atrium market of New Year goodies, festive decor and gifts near Bedok.",
+    "zh": "位于勿洛附近的冷气中庭市集，售卖年货、节庆装饰与礼品。",
+    "ms": "Pasar atrium berhawa dingin dengan juadah Tahun Baru, hiasan perayaan dan hadiah berhampiran Bedok."
+   },
+   "highlight": false,
+   "venue": "ESR BizPark @ Chai Chee"
   }
  ]
 }
