@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:12:00+08:00",
+ "updated": "2027-01-03T00:30:00+08:00",
  "events": [
   {
    "id": "sembawang-pasar",
@@ -25,7 +25,7 @@
     "zh": "传统邻里夜市，有街头小吃和游戏摊位，离三巴旺地铁站仅几步之遥。",
     "ms": "Pasar malam kejiranan klasik dengan snek jalanan dan gerai permainan, dekat dengan MRT Sembawang."
    },
-   "highlight": true,
+   "highlight": false,
    "venue": "Sun Plaza Sembawang"
   },
   {
@@ -52,7 +52,7 @@
     "zh": "每逢周三至周五的午间市集，有小吃、手工艺品和饰品。",
     "ms": "Bazar waktu makan tengah hari setiap Rabu hingga Jumaat dengan makanan ringan, barangan buatan tangan dan aksesori."
    },
-   "highlight": false,
+   "highlight": true,
    "venue": "Woodlands Health"
   },
   {
@@ -81,34 +81,6 @@
    },
    "highlight": false,
    "venue": "Temple Street, Singapore"
-  },
-  {
-   "id": "cao-yang",
-   "cat": "concert",
-   "name": "Cao Yang “For Your Eyes Only” Live in Singapore",
-   "place": {
-    "en": "Resorts World Ballroom, Sentosa",
-    "zh": "圣淘沙名胜世界宴会厅",
-    "ms": "Resorts World Ballroom, Sentosa"
-   },
-   "lat": 1.2565,
-   "lng": 103.8203,
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "time": "6pm",
-   "price": {
-    "t": "from",
-    "v": 68
-   },
-   "url": "https://www.bandwagon.asia/articles/cao-yang-announces-first-solo-singapore-concert-at-resorts-world-sentosa",
-   "source": "Bandwagon",
-   "desc": {
-    "en": "Singer Cao Yang plays his first solo concert in Singapore to kick off the new year.",
-    "zh": "曹杨在新加坡举行首场个人演唱会，为新年揭开序幕。",
-    "ms": "Penyanyi Cao Yang mengadakan konsert solo pertamanya di Singapura untuk membuka tahun baharu."
-   },
-   "highlight": false,
-   "venue": "Resorts World Ballroom"
   },
   {
    "id": "eric-moo",
@@ -356,7 +328,7 @@
     "zh": "擎天树旁的灯饰、游乐设施和圣诞市集。",
     "ms": "Pemasangan lampu, tunggangan dan pasar perayaan di tepi Supertrees."
    },
-   "highlight": true,
+   "highlight": false,
    "venue": "Gardens by the Bay"
   },
   {
@@ -576,7 +548,7 @@
     "zh": "第20届新加坡汽车展，数十个品牌和新车型遍布新达中心四个楼层。",
     "ms": "Edisi ke-20 pameran kereta terbesar Singapura, dengan berpuluh jenama dan model baharu di empat aras Suntec."
    },
-   "highlight": false,
+   "highlight": true,
    "venue": "Suntec Singapore Convention & Exhibition Centre"
   },
   {
@@ -731,8 +703,7 @@
    "end": "2027-01-11",
    "time": "8pm",
    "price": {
-    "t": "from",
-    "v": 128
+    "t": "soldout"
    },
    "url": "https://www.factmagazines.com/singapore/events/sienna-spiro-singapore-concert-2027-capitol-theatre",
    "source": "FACT Magazine",
@@ -741,7 +712,7 @@
     "zh": "英国新晋创作歌手带着深情的钢琴抒情曲登上小巧的首都戏院。",
     "ms": "Penyanyi-penulis lagu British yang sedang meningkat naik membawakan balada piano penuh jiwa di Teater Capitol yang intim."
    },
-   "highlight": true,
+   "highlight": false,
    "venue": "Capitol Theatre"
   },
   {
@@ -961,6 +932,199 @@
    },
    "highlight": false,
    "venue": "ESR BizPark @ Chai Chee"
+  },
+  {
+   "id": "boynextdoor-2027",
+   "cat": "concert",
+   "name": "BOYNEXTDOOR Tour 'Knock On Vol.2'",
+   "place": {
+    "en": "Singapore Indoor Stadium",
+    "zh": "新加坡室内体育馆",
+    "ms": "Stadium Tertutup Singapura"
+   },
+   "lat": 1.3006,
+   "lng": 103.8745,
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "time": "5pm",
+   "price": {
+    "t": "from",
+    "v": 188
+   },
+   "url": "https://www.thekallang.com.sg/en/things-to-do/events/BOYNEXTDOOR-TOUR--KNOCK-ON-VOL-2-IN-SINGAPORE.html",
+   "source": "The Kallang",
+   "desc": {
+    "en": "The K-pop boy band brings its second 'Knock On' tour to Kallang for one Saturday show.",
+    "zh": "韩团BOYNEXTDOOR带着第二轮“Knock On”巡演来到加冷，周六只演一场。",
+    "ms": "Kumpulan K-pop ini membawa jelajah 'Knock On' kedua mereka ke Kallang untuk satu persembahan hari Sabtu."
+   },
+   "highlight": false,
+   "venue": "Singapore Indoor Stadium"
+  },
+  {
+   "id": "taemin-liminal-2027",
+   "cat": "concert",
+   "name": "TAEMIN 'LiMiNaL' World Tour",
+   "place": {
+    "en": "Arena @ EXPO, Singapore EXPO Hall 7",
+    "zh": "新加坡博览中心7号厅 Arena @ EXPO",
+    "ms": "Arena @ EXPO, Dewan 7 Singapore EXPO"
+   },
+   "lat": 1.3347,
+   "lng": 103.9614,
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "time": "7pm",
+   "price": {
+    "t": "from",
+    "v": 188
+   },
+   "url": "https://www.sistic.com.sg/events/taemin0127",
+   "source": "Miss Lobang",
+   "desc": {
+    "en": "SHINee's Taemin stops in Singapore on his LiMiNaL solo tour with a big evening show at EXPO.",
+    "zh": "SHINee成员泰民的LiMiNaL个人巡演来到新加坡，在博览中心开唱一晚。",
+    "ms": "Taemin dari SHINee singgah di Singapura dalam jelajah solo LiMiNaL dengan persembahan malam di EXPO."
+   },
+   "highlight": false,
+   "venue": "Singapore EXPO Hall 7"
+  },
+  {
+   "id": "yuja-wang-2027",
+   "cat": "concert",
+   "name": "Yuja Wang Piano Recital",
+   "place": {
+    "en": "Esplanade Concert Hall",
+    "zh": "滨海艺术中心音乐厅",
+    "ms": "Dewan Konsert Esplanade"
+   },
+   "lat": 1.2897,
+   "lng": 103.8555,
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "time": "Sat 7:30pm, Sun 5pm",
+   "price": {
+    "t": "from",
+    "v": 68
+   },
+   "url": "https://www.esplanade.com/whats-on/festivals-and-series/classics/2027/yuja-wang-piano-recital",
+   "source": "Little Big Red Dot",
+   "desc": {
+    "en": "Star pianist Yuja Wang plays two solo recitals of about 70 minutes each by the bay.",
+    "zh": "明星钢琴家王羽佳在滨海艺术中心举行两场约70分钟的独奏会。",
+    "ms": "Pemain piano terkenal Yuja Wang mengadakan dua resital solo kira-kira 70 minit di tepi teluk."
+   },
+   "highlight": false,
+   "venue": "Esplanade Concert Hall"
+  },
+  {
+   "id": "quan-shui-cny-bazaar",
+   "cat": "pasar",
+   "name": "Quan Shui CNY 'Heng Ong Huat' Bazaar",
+   "place": {
+    "en": "50 Tagore Lane",
+    "zh": "泰戈尔巷50号",
+    "ms": "50 Tagore Lane"
+   },
+   "lat": 1.3935,
+   "lng": 103.831,
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "time": "10am–6pm",
+   "price": {
+    "t": "free"
+   },
+   "url": "https://quanshuiwetmarket.com/products/free-admission-to-quan-shui-2027-cny-heng-ong-huat-bazaar",
+   "source": "Quan Shui Wet Market",
+   "desc": {
+    "en": "A weekend Lunar New Year bazaar for festive snacks and goodies; entry is free but you grab a ticket online first.",
+    "zh": "周末农历新年市集，可选购年货零食；免费入场，但需先在网上领票。",
+    "ms": "Bazar Tahun Baru Cina hujung minggu untuk snek dan barangan perayaan; masuk percuma tetapi dapatkan tiket dalam talian dahulu."
+   },
+   "highlight": false,
+   "venue": "50 Tagore Lane, Singapore"
+  },
+  {
+   "id": "great-tang-sentosa",
+   "cat": "different",
+   "name": "The Great Tang: By The Sea",
+   "place": {
+    "en": "Palawan Green, Sentosa",
+    "zh": "圣淘沙巴拉湾绿地",
+    "ms": "Palawan Green, Sentosa"
+   },
+   "lat": 1.2494,
+   "lng": 103.8198,
+   "start": "2027-01-22",
+   "end": "2027-02-14",
+   "time": "See website",
+   "price": {
+    "t": "see"
+   },
+   "url": "https://littlebigreddot.com/the-great-tang-by-the-sea-sentosa-lunar-new-year-2027/",
+   "source": "Little Big Red Dot",
+   "desc": {
+    "en": "Sentosa turns a beach lawn into a Tang-dynasty carnival for Lunar New Year, with shows, games and hanfu to try on.",
+    "zh": "圣淘沙把海滩草地变成唐朝风情嘉年华，迎农历新年，有表演、游戏和汉服体验。",
+    "ms": "Sentosa menjadikan padang pantai karnival ala Dinasti Tang sempena Tahun Baru Cina, dengan persembahan, permainan dan hanfu untuk dicuba."
+   },
+   "highlight": false,
+   "venue": "Palawan Green, Sentosa"
+  },
+  {
+   "id": "asia-comics-expo-2027",
+   "cat": "different",
+   "name": "Asia Comics Expo (A.C.E.) 2027",
+   "place": {
+    "en": "Suntec Convention Centre, Hall 403",
+    "zh": "新达城会展中心403厅",
+    "ms": "Pusat Konvensyen Suntec, Dewan 403"
+   },
+   "lat": 1.2936,
+   "lng": 103.8573,
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "time": "12pm–7:30pm (Sun till 7pm)",
+   "price": {
+    "t": "from",
+    "v": 10
+   },
+   "url": "https://acgevents.sg/events/asia-comics-expo-ace-2027",
+   "source": "acgevents.sg",
+   "desc": {
+    "en": "A weekend comics and fan-art expo with artist tables, merch and cosplay at Suntec.",
+    "zh": "在新达城举行的周末漫画与同人展，有画师摊位、周边和角色扮演。",
+    "ms": "Ekspo komik dan seni peminat hujung minggu dengan meja artis, barangan dan cosplay di Suntec."
+   },
+   "highlight": false,
+   "venue": "Suntec Singapore Convention & Exhibition Centre"
+  },
+  {
+   "id": "harry-potter-mahou-dokoro",
+   "cat": "popup",
+   "name": "Harry Potter Mahou Dokoro Pop-up",
+   "place": {
+    "en": "Jewel Changi Airport, #04-230",
+    "zh": "星耀樟宜 #04-230",
+    "ms": "Jewel Changi Airport, #04-230"
+   },
+   "lat": 1.3602,
+   "lng": 103.9898,
+   "start": "2026-12-02",
+   "end": "2027-02-28",
+   "time": "10am–10pm",
+   "price": {
+    "t": "free"
+   },
+   "url": "https://districtsixtyfive.com/things-to-do-this-weekend-in-singapore/",
+   "source": "District Sixty Five",
+   "desc": {
+    "en": "A wizarding-world shop pop-up at Jewel where you can browse wands, capsule toys and collectible boxes.",
+    "zh": "星耀樟宜的哈利·波特主题快闪店，可逛魔杖、扭蛋和收藏盒。",
+    "ms": "Kedai pop-up dunia sihir di Jewel untuk melihat tongkat sakti, mainan kapsul dan kotak koleksi."
+   },
+   "highlight": true,
+   "venue": "Jewel Changi Airport"
   }
  ]
 }
